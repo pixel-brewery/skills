@@ -1,18 +1,23 @@
 {
   "source": "@pixel-brewery/mosaik-elements-foundation/custom-elements.json",
-  "version": "0.1.204",
+  "version": "0.1.260",
   "tags": [
     "mosaik-absolute",
     "mosaik-absolute-item",
     "mosaik-actionbar",
+    "mosaik-actionbar-button",
+    "mosaik-actionbar-flyout",
     "mosaik-actionbar-group",
     "mosaik-actionbar-item",
+    "mosaik-actionbar-option-grid",
+    "mosaik-actionbar-option-grid-item",
     "mosaik-actionbar-separator",
     "mosaik-anchor",
     "mosaik-app",
     "mosaik-app-header",
     "mosaik-attachment-chat-tool",
     "mosaik-audio",
+    "mosaik-audio-visualizer",
     "mosaik-autocompletebox",
     "mosaik-avatar",
     "mosaik-avatar-group",
@@ -23,6 +28,7 @@
     "mosaik-banner-group",
     "mosaik-banner-header",
     "mosaik-banner-sub-header",
+    "mosaik-barcode",
     "mosaik-beam",
     "mosaik-box",
     "mosaik-breadcrumb",
@@ -41,6 +47,7 @@
     "mosaik-calendar-sub-header",
     "mosaik-calendar-years-view",
     "mosaik-camera",
+    "mosaik-captcha",
     "mosaik-card",
     "mosaik-card-actions",
     "mosaik-card-content",
@@ -73,15 +80,30 @@
     "mosaik-chart-y-axis",
     "mosaik-chart-zoom",
     "mosaik-chat",
+    "mosaik-chat-code-block",
     "mosaik-chat-header",
     "mosaik-chat-marker",
     "mosaik-chat-message",
+    "mosaik-chat-message-action",
+    "mosaik-chat-message-approval",
     "mosaik-chat-message-avatar",
+    "mosaik-chat-message-branch",
     "mosaik-chat-message-divider",
+    "mosaik-chat-message-feedback",
+    "mosaik-chat-message-markdown",
     "mosaik-chat-message-reaction",
+    "mosaik-chat-message-reasoning",
+    "mosaik-chat-message-source",
+    "mosaik-chat-message-sources",
+    "mosaik-chat-message-step",
+    "mosaik-chat-message-steps",
     "mosaik-chat-prompt-box",
     "mosaik-chat-prompt-box-attachment-list",
     "mosaik-chat-prompt-box-queue",
+    "mosaik-chat-question",
+    "mosaik-chat-question-option",
+    "mosaik-chat-questions",
+    "mosaik-chat-suggestion",
     "mosaik-checkbox",
     "mosaik-checkbox-group",
     "mosaik-checkmark",
@@ -114,13 +136,21 @@
     "mosaik-combo-item-group",
     "mosaik-combo-item-visual",
     "mosaik-comment",
+    "mosaik-compound",
     "mosaik-compound-button",
+    "mosaik-compound-item",
+    "mosaik-condition-group",
     "mosaik-content",
+    "mosaik-context-menu",
+    "mosaik-contour",
     "mosaik-cookies-consent",
+    "mosaik-cursor",
     "mosaik-cursor-effect",
+    "mosaik-data-compound",
     "mosaik-data-list",
     "mosaik-data-table",
     "mosaik-data-tree",
+    "mosaik-databox",
     "mosaik-datebox",
     "mosaik-datetimebox",
     "mosaik-designer",
@@ -137,6 +167,7 @@
     "mosaik-dialog-header-text",
     "mosaik-disclosure",
     "mosaik-dismiss",
+    "mosaik-dither",
     "mosaik-divider",
     "mosaik-dock-panel",
     "mosaik-dot",
@@ -156,6 +187,7 @@
     "mosaik-dropdown-button",
     "mosaik-dropdown-panel",
     "mosaik-durationbox",
+    "mosaik-dynamic-form",
     "mosaik-elevation",
     "mosaik-emoji",
     "mosaik-empty-state",
@@ -174,10 +206,13 @@
     "mosaik-expander-sub-header",
     "mosaik-fab",
     "mosaik-fab-group",
+    "mosaik-file",
     "mosaik-file-picker",
+    "mosaik-file-source",
     "mosaik-file-upload",
     "mosaik-file-upload-item",
     "mosaik-filebox",
+    "mosaik-files",
     "mosaik-flip",
     "mosaik-floating",
     "mosaik-floating-trigger",
@@ -227,7 +262,11 @@
     "mosaik-icon",
     "mosaik-illustration",
     "mosaik-image",
+    "mosaik-image-cropper",
+    "mosaik-image-editor",
+    "mosaik-image-editor-toolbox",
     "mosaik-indicator",
+    "mosaik-infinite-grid",
     "mosaik-ink-bar",
     "mosaik-jumbotron",
     "mosaik-jumbotron-header",
@@ -268,6 +307,7 @@
     "mosaik-page-pre-header",
     "mosaik-pagemenu",
     "mosaik-paginator",
+    "mosaik-pane-switch",
     "mosaik-parallax",
     "mosaik-particles",
     "mosaik-password-strength-meter",
@@ -279,12 +319,14 @@
     "mosaik-perspective",
     "mosaik-pinbox",
     "mosaik-pip",
+    "mosaik-pixel-transition",
     "mosaik-placeholder",
     "mosaik-popup",
     "mosaik-portal",
     "mosaik-portal-host",
     "mosaik-portal-projection",
     "mosaik-press-button",
+    "mosaik-prize-wheel",
     "mosaik-progress-bar",
     "mosaik-progress-ring",
     "mosaik-prompt-box",
@@ -318,6 +360,7 @@
     "mosaik-scheduler-agenda-date-header",
     "mosaik-scheduler-agenda-view",
     "mosaik-scheduler-block",
+    "mosaik-scheduler-category",
     "mosaik-scheduler-cell-content",
     "mosaik-scheduler-datescale",
     "mosaik-scheduler-day-header",
@@ -325,8 +368,11 @@
     "mosaik-scheduler-event-content",
     "mosaik-scheduler-event-occurrence",
     "mosaik-scheduler-header",
+    "mosaik-scheduler-legend",
     "mosaik-scheduler-month-view",
+    "mosaik-scheduler-more-content",
     "mosaik-scheduler-now-indicator",
+    "mosaik-scheduler-quick-info",
     "mosaik-scheduler-resource",
     "mosaik-scheduler-resource-area-header",
     "mosaik-scheduler-resource-column-header",
@@ -336,6 +382,7 @@
     "mosaik-scheduler-resource-time-grid-view",
     "mosaik-scheduler-resource-timeline-view",
     "mosaik-scheduler-selection-toolbar",
+    "mosaik-scheduler-slot",
     "mosaik-scheduler-time-grid-view",
     "mosaik-scheduler-time-label",
     "mosaik-scheduler-timeline-header",
@@ -344,9 +391,13 @@
     "mosaik-scheduler-view",
     "mosaik-scheduler-view-option",
     "mosaik-scheduler-working-hours",
+    "mosaik-scheduler-year-view",
     "mosaik-scroll",
     "mosaik-scrub-slider",
     "mosaik-searchbox",
+    "mosaik-section",
+    "mosaik-section-content",
+    "mosaik-section-header",
     "mosaik-segment",
     "mosaik-segment-bar",
     "mosaik-segment-bar-item",
@@ -367,6 +418,7 @@
     "mosaik-sheet-header-text",
     "mosaik-signaturepad",
     "mosaik-skeleton",
+    "mosaik-slide-button",
     "mosaik-slider",
     "mosaik-slider2",
     "mosaik-slider2-thumb",
@@ -378,9 +430,15 @@
     "mosaik-stepper",
     "mosaik-stepper-item",
     "mosaik-sticky",
+    "mosaik-stories",
+    "mosaik-stories-group",
+    "mosaik-stories-item",
+    "mosaik-stories-tray",
+    "mosaik-stories-tray-item",
     "mosaik-success-state",
     "mosaik-suggestion-menu",
     "mosaik-summary",
+    "mosaik-swap",
     "mosaik-swipe",
     "mosaik-tab",
     "mosaik-tab-group-item",
@@ -402,8 +460,10 @@
     "mosaik-table-header",
     "mosaik-table-header-cell",
     "mosaik-table-header-row",
+    "mosaik-tag-pile",
     "mosaik-template-selector",
     "mosaik-text",
+    "mosaik-text-diff",
     "mosaik-text-effect",
     "mosaik-text-format",
     "mosaik-textbox",
@@ -427,6 +487,7 @@
     "mosaik-titlebar",
     "mosaik-toast",
     "mosaik-toast-actions",
+    "mosaik-toast-stack",
     "mosaik-toggle-button",
     "mosaik-toggle-button-group",
     "mosaik-toggle-switch",
@@ -437,6 +498,7 @@
     "mosaik-tour-anchor",
     "mosaik-tour-nav",
     "mosaik-tour-step",
+    "mosaik-translationbox",
     "mosaik-tree",
     "mosaik-tree-item",
     "mosaik-updown-spinner",
@@ -453,23 +515,30 @@
     "Absolute",
     "AbsoluteItem",
     "Actionbar",
+    "ActionbarButton",
+    "ActionbarFlyout",
     "ActionbarGroup",
     "ActionbarItem",
+    "ActionbarOptionGrid",
+    "ActionbarOptionGridItem",
     "ActionbarSeparator",
     "Anchor",
     "App",
     "AppHeader",
     "AttachmentChatTool",
     "Audio",
+    "AudioVisualizer",
     "Autocompletebox",
     "Avatar",
     "AvatarGroup",
+    "BackTop",
     "Backdrop",
     "Badge",
     "Banner",
     "BannerGroup",
     "BannerHeader",
     "BannerSubHeader",
+    "Barcode",
     "Beam",
     "Box",
     "Breadcrumb",
@@ -484,6 +553,7 @@
     "CalendarItem",
     "CalendarSubHeader",
     "Camera",
+    "Captcha",
     "Card",
     "CardActions",
     "CardContent",
@@ -516,15 +586,30 @@
     "ChartYAxis",
     "ChartZoom",
     "Chat",
+    "ChatCodeBlock",
     "ChatHeader",
     "ChatMarker",
     "ChatMessage",
+    "ChatMessageAction",
+    "ChatMessageApproval",
     "ChatMessageAvatar",
+    "ChatMessageBranch",
     "ChatMessageDivider",
+    "ChatMessageFeedback",
+    "ChatMessageMarkdown",
     "ChatMessageReaction",
+    "ChatMessageReasoning",
+    "ChatMessageSource",
+    "ChatMessageSources",
+    "ChatMessageStep",
+    "ChatMessageSteps",
     "ChatPromptBox",
     "ChatPromptBoxAttachmentList",
     "ChatPromptBoxQueue",
+    "ChatQuestion",
+    "ChatQuestionOption",
+    "ChatQuestions",
+    "ChatSuggestion",
     "Checkbox",
     "CheckboxGroup",
     "Checkmark",
@@ -557,12 +642,20 @@
     "ComboItemGroup",
     "ComboItemVisual",
     "Comment",
+    "Compound",
     "CompoundButton",
+    "CompoundItem",
+    "ConditionGroup",
+    "ContextMenu",
+    "Contour",
     "CookiesConsent",
+    "Cursor",
     "CursorEffect",
+    "DataCompound",
     "DataList",
     "DataTable",
     "DataTree",
+    "Databox",
     "Datebox",
     "Datetimebox",
     "Designer",
@@ -579,6 +672,7 @@
     "DialogHeaderText",
     "Disclosure",
     "Dismiss",
+    "Dither",
     "Divider",
     "DockPanel",
     "Dot",
@@ -598,6 +692,7 @@
     "DropdownButton",
     "DropdownPanel",
     "Durationbox",
+    "DynamicForm",
     "Elevation",
     "Emoji",
     "EmptyState",
@@ -613,10 +708,13 @@
     "ExpanderSubHeader",
     "Fab",
     "FabGroup",
+    "File",
     "FilePicker",
+    "FileSource",
     "FileUpload",
     "FileUploadItem",
     "Filebox",
+    "Files",
     "Flip",
     "Floating",
     "FloatingTrigger",
@@ -666,7 +764,11 @@
     "Icon",
     "Illustration",
     "Image",
+    "ImageCropper",
+    "ImageEditor",
+    "ImageEditorToolbox",
     "Indicator",
+    "InfiniteGrid",
     "Jumbotron",
     "JumbotronHeader",
     "JumbotronSubHeader",
@@ -707,6 +809,7 @@
     "PagePreHeader",
     "Pagemenu",
     "Paginator",
+    "PaneSwitch",
     "Parallax",
     "Particles",
     "PasswordStrengthMeter",
@@ -718,12 +821,14 @@
     "Perspective",
     "Pinbox",
     "Pip",
+    "PixelTransition",
     "Placeholder",
     "Popup",
     "Portal",
     "PortalHost",
     "PortalProjection",
     "PressButton",
+    "PrizeWheel",
     "ProgressBar",
     "ProgressRing",
     "PromptBox",
@@ -752,17 +857,22 @@
     "Scheduler",
     "SchedulerAgendaDateHeader",
     "SchedulerBlock",
+    "SchedulerCategory",
     "SchedulerCellContent",
     "SchedulerDayHeader",
     "SchedulerEvent",
     "SchedulerEventContent",
     "SchedulerHeader",
+    "SchedulerLegend",
+    "SchedulerMoreContent",
+    "SchedulerQuickInfo",
     "SchedulerResource",
     "SchedulerResourceAreaHeader",
     "SchedulerResourceColumnHeader",
     "SchedulerResourceGroup",
     "SchedulerResourceRow",
     "SchedulerSelectionToolbar",
+    "SchedulerSlot",
     "SchedulerTimeLabel",
     "SchedulerTimelineHeader",
     "SchedulerView",
@@ -771,6 +881,9 @@
     "Scroll",
     "ScrubSlider",
     "Searchbox",
+    "Section",
+    "SectionContent",
+    "SectionHeader",
     "Segment",
     "SegmentBar",
     "SegmentBarItem",
@@ -791,6 +904,7 @@
     "SheetHeaderText",
     "Signaturepad",
     "Skeleton",
+    "SlideButton",
     "Slider",
     "Slider2",
     "Slider2Thumb",
@@ -802,9 +916,15 @@
     "Stepper",
     "StepperItem",
     "Sticky",
+    "Stories",
+    "StoriesGroup",
+    "StoriesItem",
+    "StoriesTray",
+    "StoriesTrayItem",
     "SuccessState",
     "SuggestionMenu",
     "Summary",
+    "Swap",
     "Swipe",
     "Tab",
     "TabGroupItem",
@@ -826,7 +946,9 @@
     "TableHeader",
     "TableHeaderCell",
     "TableHeaderRow",
+    "TagPile",
     "Text",
+    "TextDiff",
     "TextEffect",
     "TextFormat",
     "Textbox",
@@ -848,6 +970,7 @@
     "TimelineSeparator",
     "Toast",
     "ToastActions",
+    "ToastStack",
     "ToggleButton",
     "ToggleButtonGroup",
     "ToggleSwitch",
@@ -858,6 +981,7 @@
     "TourAnchor",
     "TourNav",
     "TourStep",
+    "Translationbox",
     "Tree",
     "TreeItem",
     "UpdownSpinner",
@@ -875,23 +999,30 @@
       "Absolute",
       "AbsoluteItem",
       "Actionbar",
+      "ActionbarButton",
+      "ActionbarFlyout",
       "ActionbarGroup",
       "ActionbarItem",
+      "ActionbarOptionGrid",
+      "ActionbarOptionGridItem",
       "ActionbarSeparator",
       "Anchor",
       "App",
       "AppHeader",
       "AttachmentChatTool",
       "Audio",
+      "AudioVisualizer",
       "Autocompletebox",
       "Avatar",
       "AvatarGroup",
+      "BackTop",
       "Backdrop",
       "Badge",
       "Banner",
       "BannerGroup",
       "BannerHeader",
       "BannerSubHeader",
+      "Barcode",
       "Beam",
       "Box",
       "Breadcrumb",
@@ -906,6 +1037,7 @@
       "CalendarItem",
       "CalendarSubHeader",
       "Camera",
+      "Captcha",
       "Card",
       "CardActions",
       "CardContent",
@@ -919,15 +1051,30 @@
       "Cell",
       "CellGroup",
       "Chat",
+      "ChatCodeBlock",
       "ChatHeader",
       "ChatMarker",
       "ChatMessage",
+      "ChatMessageAction",
+      "ChatMessageApproval",
       "ChatMessageAvatar",
+      "ChatMessageBranch",
       "ChatMessageDivider",
+      "ChatMessageFeedback",
+      "ChatMessageMarkdown",
       "ChatMessageReaction",
+      "ChatMessageReasoning",
+      "ChatMessageSource",
+      "ChatMessageSources",
+      "ChatMessageStep",
+      "ChatMessageSteps",
       "ChatPromptBox",
       "ChatPromptBoxAttachmentList",
       "ChatPromptBoxQueue",
+      "ChatQuestion",
+      "ChatQuestionOption",
+      "ChatQuestions",
+      "ChatSuggestion",
       "Checkbox",
       "CheckboxGroup",
       "Checkmark",
@@ -959,12 +1106,20 @@
       "ComboItemGroup",
       "ComboItemVisual",
       "Comment",
+      "Compound",
       "CompoundButton",
+      "CompoundItem",
+      "ConditionGroup",
+      "ContextMenu",
+      "Contour",
       "CookiesConsent",
+      "Cursor",
       "CursorEffect",
+      "DataCompound",
       "DataList",
       "DataTable",
       "DataTree",
+      "Databox",
       "Datebox",
       "Datetimebox",
       "Designer",
@@ -981,6 +1136,7 @@
       "DialogHeaderText",
       "Disclosure",
       "Dismiss",
+      "Dither",
       "Divider",
       "DockPanel",
       "Dot",
@@ -1000,6 +1156,7 @@
       "DropdownButton",
       "DropdownPanel",
       "Durationbox",
+      "DynamicForm",
       "Elevation",
       "Emoji",
       "EmptyState",
@@ -1015,10 +1172,13 @@
       "ExpanderSubHeader",
       "Fab",
       "FabGroup",
+      "File",
       "FilePicker",
+      "FileSource",
       "FileUpload",
       "FileUploadItem",
       "Filebox",
+      "Files",
       "Flip",
       "Floating",
       "FloatingTrigger",
@@ -1046,7 +1206,11 @@
       "Icon",
       "Illustration",
       "Image",
+      "ImageCropper",
+      "ImageEditor",
+      "ImageEditorToolbox",
       "Indicator",
+      "InfiniteGrid",
       "Jumbotron",
       "JumbotronHeader",
       "JumbotronSubHeader",
@@ -1085,6 +1249,7 @@
       "PagePreHeader",
       "Pagemenu",
       "Paginator",
+      "PaneSwitch",
       "Parallax",
       "Particles",
       "PasswordStrengthMeter",
@@ -1095,12 +1260,14 @@
       "Perspective",
       "Pinbox",
       "Pip",
+      "PixelTransition",
       "Placeholder",
       "Popup",
       "Portal",
       "PortalHost",
       "PortalProjection",
       "PressButton",
+      "PrizeWheel",
       "ProgressBar",
       "ProgressRing",
       "PromptBox",
@@ -1127,17 +1294,22 @@
       "Scheduler",
       "SchedulerAgendaDateHeader",
       "SchedulerBlock",
+      "SchedulerCategory",
       "SchedulerCellContent",
       "SchedulerDayHeader",
       "SchedulerEvent",
       "SchedulerEventContent",
       "SchedulerHeader",
+      "SchedulerLegend",
+      "SchedulerMoreContent",
+      "SchedulerQuickInfo",
       "SchedulerResource",
       "SchedulerResourceAreaHeader",
       "SchedulerResourceColumnHeader",
       "SchedulerResourceGroup",
       "SchedulerResourceRow",
       "SchedulerSelectionToolbar",
+      "SchedulerSlot",
       "SchedulerTimeLabel",
       "SchedulerTimelineHeader",
       "SchedulerView",
@@ -1146,6 +1318,9 @@
       "Scroll",
       "ScrubSlider",
       "Searchbox",
+      "Section",
+      "SectionContent",
+      "SectionHeader",
       "Segment",
       "SegmentBar",
       "SegmentBarItem",
@@ -1165,6 +1340,7 @@
       "SheetHeaderSubText",
       "SheetHeaderText",
       "Skeleton",
+      "SlideButton",
       "Slider",
       "Slider2",
       "Slider2Thumb",
@@ -1175,9 +1351,15 @@
       "Stepper",
       "StepperItem",
       "Sticky",
+      "Stories",
+      "StoriesGroup",
+      "StoriesItem",
+      "StoriesTray",
+      "StoriesTrayItem",
       "SuccessState",
       "SuggestionMenu",
       "Summary",
+      "Swap",
       "Swipe",
       "Tab",
       "TabGroupItem",
@@ -1199,7 +1381,9 @@
       "TableHeader",
       "TableHeaderCell",
       "TableHeaderRow",
+      "TagPile",
       "Text",
+      "TextDiff",
       "TextEffect",
       "TextFormat",
       "Textbox",
@@ -1221,6 +1405,7 @@
       "TimelineSeparator",
       "Toast",
       "ToastActions",
+      "ToastStack",
       "ToggleButton",
       "ToggleButtonGroup",
       "ToggleSwitch",
@@ -1231,6 +1416,7 @@
       "TourAnchor",
       "TourNav",
       "TourStep",
+      "Translationbox",
       "Tree",
       "TreeItem",
       "UpdownSpinner",
@@ -1249,8 +1435,12 @@
     ],
     "@pixel-brewery/mosaik-elements-react/components/actionbar": [
       "Actionbar",
+      "ActionbarButton",
+      "ActionbarFlyout",
       "ActionbarGroup",
       "ActionbarItem",
+      "ActionbarOptionGrid",
+      "ActionbarOptionGridItem",
       "ActionbarSeparator"
     ],
     "@pixel-brewery/mosaik-elements-react/components/anchor": [
@@ -1259,12 +1449,18 @@
     "@pixel-brewery/mosaik-elements-react/components/audio": [
       "Audio"
     ],
+    "@pixel-brewery/mosaik-elements-react/components/audio-visualizer": [
+      "AudioVisualizer"
+    ],
     "@pixel-brewery/mosaik-elements-react/components/auto-complete-box": [
       "Autocompletebox"
     ],
     "@pixel-brewery/mosaik-elements-react/components/avatar": [
       "Avatar",
       "AvatarGroup"
+    ],
+    "@pixel-brewery/mosaik-elements-react/components/back-top": [
+      "BackTop"
     ],
     "@pixel-brewery/mosaik-elements-react/components/backdrop": [
       "Backdrop"
@@ -1279,6 +1475,9 @@
     ],
     "@pixel-brewery/mosaik-elements-react/components/banner-group": [
       "BannerGroup"
+    ],
+    "@pixel-brewery/mosaik-elements-react/components/barcode": [
+      "Barcode"
     ],
     "@pixel-brewery/mosaik-elements-react/components/beam": [
       "Beam"
@@ -1311,6 +1510,9 @@
     ],
     "@pixel-brewery/mosaik-elements-react/components/camera": [
       "Camera"
+    ],
+    "@pixel-brewery/mosaik-elements-react/components/captcha": [
+      "Captcha"
     ],
     "@pixel-brewery/mosaik-elements-react/components/card": [
       "Card",
@@ -1356,15 +1558,30 @@
     "@pixel-brewery/mosaik-elements-react/components/chat": [
       "AttachmentChatTool",
       "Chat",
+      "ChatCodeBlock",
       "ChatHeader",
       "ChatMarker",
       "ChatMessage",
+      "ChatMessageAction",
+      "ChatMessageApproval",
       "ChatMessageAvatar",
+      "ChatMessageBranch",
       "ChatMessageDivider",
+      "ChatMessageFeedback",
+      "ChatMessageMarkdown",
       "ChatMessageReaction",
+      "ChatMessageReasoning",
+      "ChatMessageSource",
+      "ChatMessageSources",
+      "ChatMessageStep",
+      "ChatMessageSteps",
       "ChatPromptBox",
       "ChatPromptBoxAttachmentList",
       "ChatPromptBoxQueue",
+      "ChatQuestion",
+      "ChatQuestionOption",
+      "ChatQuestions",
+      "ChatSuggestion",
       "Mention",
       "MentionText",
       "ReactionChatTool",
@@ -1436,14 +1653,36 @@
     "@pixel-brewery/mosaik-elements-react/components/comment": [
       "Comment"
     ],
+    "@pixel-brewery/mosaik-elements-react/components/compound": [
+      "Compound",
+      "CompoundItem"
+    ],
     "@pixel-brewery/mosaik-elements-react/components/compound-button": [
       "CompoundButton"
+    ],
+    "@pixel-brewery/mosaik-elements-react/components/condition-group": [
+      "ConditionGroup"
+    ],
+    "@pixel-brewery/mosaik-elements-react/components/context-menu": [
+      "ContextMenu"
+    ],
+    "@pixel-brewery/mosaik-elements-react/components/contour": [
+      "Contour"
     ],
     "@pixel-brewery/mosaik-elements-react/components/cookie-consent": [
       "CookiesConsent"
     ],
+    "@pixel-brewery/mosaik-elements-react/components/cursor": [
+      "Cursor"
+    ],
     "@pixel-brewery/mosaik-elements-react/components/cursor-effect": [
       "CursorEffect"
+    ],
+    "@pixel-brewery/mosaik-elements-react/components/data-box": [
+      "Databox"
+    ],
+    "@pixel-brewery/mosaik-elements-react/components/data-compound": [
+      "DataCompound"
     ],
     "@pixel-brewery/mosaik-elements-react/components/data-list": [
       "DataList"
@@ -1481,6 +1720,9 @@
     ],
     "@pixel-brewery/mosaik-elements-react/components/dismiss": [
       "Dismiss"
+    ],
+    "@pixel-brewery/mosaik-elements-react/components/dither": [
+      "Dither"
     ],
     "@pixel-brewery/mosaik-elements-react/components/divider": [
       "Divider"
@@ -1554,6 +1796,11 @@
       "FileUpload",
       "FileUploadItem"
     ],
+    "@pixel-brewery/mosaik-elements-react/components/files": [
+      "File",
+      "FileSource",
+      "Files"
+    ],
     "@pixel-brewery/mosaik-elements-react/components/flip": [
       "Flip"
     ],
@@ -1594,6 +1841,7 @@
       "FooterItemGroup"
     ],
     "@pixel-brewery/mosaik-elements-react/components/forms": [
+      "DynamicForm",
       "Form",
       "FormField"
     ],
@@ -1643,8 +1891,18 @@
     "@pixel-brewery/mosaik-elements-react/components/image": [
       "Image"
     ],
+    "@pixel-brewery/mosaik-elements-react/components/image-cropper": [
+      "ImageCropper"
+    ],
+    "@pixel-brewery/mosaik-elements-react/components/image-editor": [
+      "ImageEditor",
+      "ImageEditorToolbox"
+    ],
     "@pixel-brewery/mosaik-elements-react/components/indicator": [
       "Indicator"
+    ],
+    "@pixel-brewery/mosaik-elements-react/components/infinite-grid": [
+      "InfiniteGrid"
     ],
     "@pixel-brewery/mosaik-elements-react/components/jumbotron": [
       "Jumbotron",
@@ -1725,6 +1983,9 @@
     "@pixel-brewery/mosaik-elements-react/components/paginator": [
       "Paginator"
     ],
+    "@pixel-brewery/mosaik-elements-react/components/pane-switch": [
+      "PaneSwitch"
+    ],
     "@pixel-brewery/mosaik-elements-react/components/parallax": [
       "Parallax"
     ],
@@ -1756,6 +2017,9 @@
     "@pixel-brewery/mosaik-elements-react/components/pip": [
       "Pip"
     ],
+    "@pixel-brewery/mosaik-elements-react/components/pixel-transition": [
+      "PixelTransition"
+    ],
     "@pixel-brewery/mosaik-elements-react/components/placeholder": [
       "Placeholder"
     ],
@@ -1769,6 +2033,9 @@
     ],
     "@pixel-brewery/mosaik-elements-react/components/press-button": [
       "PressButton"
+    ],
+    "@pixel-brewery/mosaik-elements-react/components/prize-wheel": [
+      "PrizeWheel"
     ],
     "@pixel-brewery/mosaik-elements-react/components/progress-bar": [
       "ProgressBar"
@@ -1832,17 +2099,22 @@
       "Scheduler",
       "SchedulerAgendaDateHeader",
       "SchedulerBlock",
+      "SchedulerCategory",
       "SchedulerCellContent",
       "SchedulerDayHeader",
       "SchedulerEvent",
       "SchedulerEventContent",
       "SchedulerHeader",
+      "SchedulerLegend",
+      "SchedulerMoreContent",
+      "SchedulerQuickInfo",
       "SchedulerResource",
       "SchedulerResourceAreaHeader",
       "SchedulerResourceColumnHeader",
       "SchedulerResourceGroup",
       "SchedulerResourceRow",
       "SchedulerSelectionToolbar",
+      "SchedulerSlot",
       "SchedulerTimeLabel",
       "SchedulerTimelineHeader",
       "SchedulerView",
@@ -1857,6 +2129,11 @@
     ],
     "@pixel-brewery/mosaik-elements-react/components/search-box": [
       "Searchbox"
+    ],
+    "@pixel-brewery/mosaik-elements-react/components/section": [
+      "Section",
+      "SectionContent",
+      "SectionHeader"
     ],
     "@pixel-brewery/mosaik-elements-react/components/segment": [
       "Segment",
@@ -1898,6 +2175,9 @@
     "@pixel-brewery/mosaik-elements-react/components/skeleton": [
       "Skeleton"
     ],
+    "@pixel-brewery/mosaik-elements-react/components/slide-button": [
+      "SlideButton"
+    ],
     "@pixel-brewery/mosaik-elements-react/components/slider": [
       "Slider"
     ],
@@ -1927,11 +2207,21 @@
     "@pixel-brewery/mosaik-elements-react/components/sticky": [
       "Sticky"
     ],
+    "@pixel-brewery/mosaik-elements-react/components/stories": [
+      "Stories",
+      "StoriesGroup",
+      "StoriesItem",
+      "StoriesTray",
+      "StoriesTrayItem"
+    ],
     "@pixel-brewery/mosaik-elements-react/components/success": [
       "SuccessState"
     ],
     "@pixel-brewery/mosaik-elements-react/components/summary": [
       "Summary"
+    ],
+    "@pixel-brewery/mosaik-elements-react/components/swap": [
+      "Swap"
     ],
     "@pixel-brewery/mosaik-elements-react/components/swipe": [
       "Swipe"
@@ -1962,11 +2252,17 @@
       "TableHeaderCell",
       "TableHeaderRow"
     ],
+    "@pixel-brewery/mosaik-elements-react/components/tag-pile": [
+      "TagPile"
+    ],
     "@pixel-brewery/mosaik-elements-react/components/text": [
       "Text"
     ],
     "@pixel-brewery/mosaik-elements-react/components/text-box": [
       "Textbox"
+    ],
+    "@pixel-brewery/mosaik-elements-react/components/text-diff": [
+      "TextDiff"
     ],
     "@pixel-brewery/mosaik-elements-react/components/text-effect": [
       "TextEffect"
@@ -2013,7 +2309,8 @@
     ],
     "@pixel-brewery/mosaik-elements-react/components/toast": [
       "Toast",
-      "ToastActions"
+      "ToastActions",
+      "ToastStack"
     ],
     "@pixel-brewery/mosaik-elements-react/components/toggle-button": [
       "ToggleButton",
@@ -2036,6 +2333,9 @@
       "TourAnchor",
       "TourNav",
       "TourStep"
+    ],
+    "@pixel-brewery/mosaik-elements-react/components/translation-box": [
+      "Translationbox"
     ],
     "@pixel-brewery/mosaik-elements-react/components/tree": [
       "Tree",
@@ -2066,24 +2366,31 @@
     "@pixel-brewery/mosaik-elements-vue": [
       "AbsoluteComponent",
       "AbsoluteItemComponent",
+      "ActionbarButtonComponent",
       "ActionbarComponent",
+      "ActionbarFlyoutComponent",
       "ActionbarGroupComponent",
       "ActionbarItemComponent",
+      "ActionbarOptionGridComponent",
+      "ActionbarOptionGridItemComponent",
       "ActionbarSeparatorComponent",
       "AnchorComponent",
       "AppComponent",
       "AppHeaderComponent",
       "AttachmentChatToolComponent",
       "AudioComponent",
+      "AudioVisualizerComponent",
       "AutocompleteboxComponent",
       "AvatarComponent",
       "AvatarGroupComponent",
+      "BackTopComponent",
       "BackdropComponent",
       "BadgeComponent",
       "BannerComponent",
       "BannerGroupComponent",
       "BannerHeaderComponent",
       "BannerSubHeaderComponent",
+      "BarcodeComponent",
       "BeamComponent",
       "BoxComponent",
       "BreadcrumbComponent",
@@ -2098,6 +2405,7 @@
       "CalendarItemComponent",
       "CalendarSubHeaderComponent",
       "CameraComponent",
+      "CaptchaComponent",
       "CardActionsComponent",
       "CardComponent",
       "CardContentComponent",
@@ -2110,16 +2418,31 @@
       "CarouselItemComponent",
       "CellComponent",
       "CellGroupComponent",
+      "ChatCodeBlockComponent",
       "ChatComponent",
       "ChatHeaderComponent",
       "ChatMarkerComponent",
+      "ChatMessageActionComponent",
+      "ChatMessageApprovalComponent",
       "ChatMessageAvatarComponent",
+      "ChatMessageBranchComponent",
       "ChatMessageComponent",
       "ChatMessageDividerComponent",
+      "ChatMessageFeedbackComponent",
+      "ChatMessageMarkdownComponent",
       "ChatMessageReactionComponent",
+      "ChatMessageReasoningComponent",
+      "ChatMessageSourceComponent",
+      "ChatMessageSourcesComponent",
+      "ChatMessageStepComponent",
+      "ChatMessageStepsComponent",
       "ChatPromptBoxAttachmentListComponent",
       "ChatPromptBoxComponent",
       "ChatPromptBoxQueueComponent",
+      "ChatQuestionComponent",
+      "ChatQuestionOptionComponent",
+      "ChatQuestionsComponent",
+      "ChatSuggestionComponent",
       "CheckboxComponent",
       "CheckboxGroupComponent",
       "CheckmarkComponent",
@@ -2153,11 +2476,19 @@
       "ComboTrigger",
       "CommentComponent",
       "CompoundButtonComponent",
+      "CompoundComponent",
+      "CompoundItemComponent",
+      "ConditionGroupComponent",
+      "ContextMenuComponent",
+      "ContourComponent",
       "CookiesConsentComponent",
+      "CursorComponent",
       "CursorEffectComponent",
+      "DataCompoundComponent",
       "DataListComponent",
       "DataTableComponent",
       "DataTreeComponent",
+      "DataboxComponent",
       "DateboxComponent",
       "DatetimeboxComponent",
       "DesignerCanvasComponent",
@@ -2174,6 +2505,7 @@
       "DialogHeaderTextComponent",
       "DisclosureComponent",
       "DismissComponent",
+      "DitherComponent",
       "DividerComponent",
       "DockPanelComponent",
       "DotComponent",
@@ -2193,6 +2525,7 @@
       "DropdownComponent",
       "DropdownPanelComponent",
       "DurationboxComponent",
+      "DynamicFormComponent",
       "ElevationComponent",
       "EmojiComponent",
       "EmptyStateComponent",
@@ -2208,10 +2541,13 @@
       "ExpanderSubHeaderComponent",
       "FabComponent",
       "FabGroupComponent",
+      "FileComponent",
       "FilePickerComponent",
+      "FileSourceComponent",
       "FileUploadComponent",
       "FileUploadItemComponent",
       "FileboxComponent",
+      "FilesComponent",
       "FlipComponent",
       "FloatingComponent",
       "FloatingTriggerComponent",
@@ -2239,7 +2575,11 @@
       "IconComponent",
       "IllustrationComponent",
       "ImageComponent",
+      "ImageCropperComponent",
+      "ImageEditorComponent",
+      "ImageEditorToolboxComponent",
       "IndicatorComponent",
+      "InfiniteGridComponent",
       "JumbotronComponent",
       "JumbotronHeaderComponent",
       "JumbotronSubHeaderComponent",
@@ -2279,6 +2619,7 @@
       "PagePreHeaderComponent",
       "PagemenuComponent",
       "PaginatorComponent",
+      "PaneSwitchComponent",
       "ParallaxComponent",
       "ParticlesComponent",
       "PasswordStrengthMeterComponent",
@@ -2289,12 +2630,14 @@
       "PerspectiveComponent",
       "PinboxComponent",
       "PipComponent",
+      "PixelTransitionComponent",
       "PlaceholderComponent",
       "PopupComponent",
       "PortalComponent",
       "PortalHostComponent",
       "PortalProjectionComponent",
       "PressButtonComponent",
+      "PrizeWheelComponent",
       "ProgressBarComponent",
       "ProgressRingComponent",
       "PromptBoxAttachmentListComponent",
@@ -2320,18 +2663,23 @@
       "ScaleComponent",
       "SchedulerAgendaDateHeaderComponent",
       "SchedulerBlockComponent",
+      "SchedulerCategoryComponent",
       "SchedulerCellContentComponent",
       "SchedulerComponent",
       "SchedulerDayHeaderComponent",
       "SchedulerEventComponent",
       "SchedulerEventContentComponent",
       "SchedulerHeaderComponent",
+      "SchedulerLegendComponent",
+      "SchedulerMoreContentComponent",
+      "SchedulerQuickInfoComponent",
       "SchedulerResourceAreaHeaderComponent",
       "SchedulerResourceColumnHeaderComponent",
       "SchedulerResourceComponent",
       "SchedulerResourceGroupComponent",
       "SchedulerResourceRowComponent",
       "SchedulerSelectionToolbarComponent",
+      "SchedulerSlotComponent",
       "SchedulerTimeLabelComponent",
       "SchedulerTimelineHeaderComponent",
       "SchedulerViewComponent",
@@ -2340,6 +2688,9 @@
       "ScrollComponent",
       "ScrubSliderComponent",
       "SearchboxComponent",
+      "SectionComponent",
+      "SectionContentComponent",
+      "SectionHeaderComponent",
       "SegmentBarComponent",
       "SegmentBarItemComponent",
       "SegmentComponent",
@@ -2360,6 +2711,7 @@
       "SheetHeaderSubTextComponent",
       "SheetHeaderTextComponent",
       "SkeletonComponent",
+      "SlideButtonComponent",
       "Slider2Component",
       "Slider2ThumbComponent",
       "SliderComponent",
@@ -2370,9 +2722,15 @@
       "StepperComponent",
       "StepperItemComponent",
       "StickyComponent",
+      "StoriesComponent",
+      "StoriesGroupComponent",
+      "StoriesItemComponent",
+      "StoriesTrayComponent",
+      "StoriesTrayItemComponent",
       "SuccessStateComponent",
       "SuggestionMenuComponent",
       "SummaryComponent",
+      "SwapComponent",
       "SwipeComponent",
       "TabComponent",
       "TabGroupItemComponent",
@@ -2394,7 +2752,9 @@
       "TableHeaderCellComponent",
       "TableHeaderComponent",
       "TableHeaderRowComponent",
+      "TagPileComponent",
       "TextComponent",
+      "TextDiffComponent",
       "TextEffectComponent",
       "TextFormatComponent",
       "TextboxComponent",
@@ -2416,6 +2776,7 @@
       "TimelineSeparatorComponent",
       "ToastActionsComponent",
       "ToastComponent",
+      "ToastStackComponent",
       "ToggleButtonComponent",
       "ToggleButtonGroupComponent",
       "ToggleSwitchComponent",
@@ -2426,6 +2787,7 @@
       "TourComponent",
       "TourNavComponent",
       "TourStepComponent",
+      "TranslationboxComponent",
       "TreeComponent",
       "TreeItemComponent",
       "UpdownSpinnerComponent",
@@ -2436,16 +2798,23 @@
       "WheelPickerComponent",
       "WizardComponent",
       "WizardStepComponent",
-      "WrapComponent"
+      "WrapComponent",
+      "vMosaikContextMenuTrigger",
+      "vMosaikContextMenuValue",
+      "vMosaikShortcut"
     ],
     "@pixel-brewery/mosaik-elements-vue/components/absolute": [
       "AbsoluteComponent",
       "AbsoluteItemComponent"
     ],
     "@pixel-brewery/mosaik-elements-vue/components/actionbar": [
+      "ActionbarButtonComponent",
       "ActionbarComponent",
+      "ActionbarFlyoutComponent",
       "ActionbarGroupComponent",
       "ActionbarItemComponent",
+      "ActionbarOptionGridComponent",
+      "ActionbarOptionGridItemComponent",
       "ActionbarSeparatorComponent"
     ],
     "@pixel-brewery/mosaik-elements-vue/components/anchor": [
@@ -2454,12 +2823,18 @@
     "@pixel-brewery/mosaik-elements-vue/components/audio": [
       "AudioComponent"
     ],
+    "@pixel-brewery/mosaik-elements-vue/components/audio-visualizer": [
+      "AudioVisualizerComponent"
+    ],
     "@pixel-brewery/mosaik-elements-vue/components/auto-complete-box": [
       "AutocompleteboxComponent"
     ],
     "@pixel-brewery/mosaik-elements-vue/components/avatar": [
       "AvatarComponent",
       "AvatarGroupComponent"
+    ],
+    "@pixel-brewery/mosaik-elements-vue/components/back-top": [
+      "BackTopComponent"
     ],
     "@pixel-brewery/mosaik-elements-vue/components/backdrop": [
       "BackdropComponent"
@@ -2474,6 +2849,9 @@
     ],
     "@pixel-brewery/mosaik-elements-vue/components/banner-group": [
       "BannerGroupComponent"
+    ],
+    "@pixel-brewery/mosaik-elements-vue/components/barcode": [
+      "BarcodeComponent"
     ],
     "@pixel-brewery/mosaik-elements-vue/components/beam": [
       "BeamComponent"
@@ -2506,6 +2884,9 @@
     ],
     "@pixel-brewery/mosaik-elements-vue/components/camera": [
       "CameraComponent"
+    ],
+    "@pixel-brewery/mosaik-elements-vue/components/captcha": [
+      "CaptchaComponent"
     ],
     "@pixel-brewery/mosaik-elements-vue/components/card": [
       "CardActionsComponent",
@@ -2551,16 +2932,31 @@
     ],
     "@pixel-brewery/mosaik-elements-vue/components/chat": [
       "AttachmentChatToolComponent",
+      "ChatCodeBlockComponent",
       "ChatComponent",
       "ChatHeaderComponent",
       "ChatMarkerComponent",
+      "ChatMessageActionComponent",
+      "ChatMessageApprovalComponent",
       "ChatMessageAvatarComponent",
+      "ChatMessageBranchComponent",
       "ChatMessageComponent",
       "ChatMessageDividerComponent",
+      "ChatMessageFeedbackComponent",
+      "ChatMessageMarkdownComponent",
       "ChatMessageReactionComponent",
+      "ChatMessageReasoningComponent",
+      "ChatMessageSourceComponent",
+      "ChatMessageSourcesComponent",
+      "ChatMessageStepComponent",
+      "ChatMessageStepsComponent",
       "ChatPromptBoxAttachmentListComponent",
       "ChatPromptBoxComponent",
       "ChatPromptBoxQueueComponent",
+      "ChatQuestionComponent",
+      "ChatQuestionOptionComponent",
+      "ChatQuestionsComponent",
+      "ChatSuggestionComponent",
       "MentionComponent",
       "MentionTextComponent",
       "ReactionChatToolComponent",
@@ -2633,14 +3029,36 @@
     "@pixel-brewery/mosaik-elements-vue/components/comment": [
       "CommentComponent"
     ],
+    "@pixel-brewery/mosaik-elements-vue/components/compound": [
+      "CompoundComponent",
+      "CompoundItemComponent"
+    ],
     "@pixel-brewery/mosaik-elements-vue/components/compound-button": [
       "CompoundButtonComponent"
+    ],
+    "@pixel-brewery/mosaik-elements-vue/components/condition-group": [
+      "ConditionGroupComponent"
+    ],
+    "@pixel-brewery/mosaik-elements-vue/components/context-menu": [
+      "ContextMenuComponent"
+    ],
+    "@pixel-brewery/mosaik-elements-vue/components/contour": [
+      "ContourComponent"
     ],
     "@pixel-brewery/mosaik-elements-vue/components/cookie-consent": [
       "CookiesConsentComponent"
     ],
+    "@pixel-brewery/mosaik-elements-vue/components/cursor": [
+      "CursorComponent"
+    ],
     "@pixel-brewery/mosaik-elements-vue/components/cursor-effect": [
       "CursorEffectComponent"
+    ],
+    "@pixel-brewery/mosaik-elements-vue/components/data-box": [
+      "DataboxComponent"
+    ],
+    "@pixel-brewery/mosaik-elements-vue/components/data-compound": [
+      "DataCompoundComponent"
     ],
     "@pixel-brewery/mosaik-elements-vue/components/data-list": [
       "DataListComponent"
@@ -2678,6 +3096,9 @@
     ],
     "@pixel-brewery/mosaik-elements-vue/components/dismiss": [
       "DismissComponent"
+    ],
+    "@pixel-brewery/mosaik-elements-vue/components/dither": [
+      "DitherComponent"
     ],
     "@pixel-brewery/mosaik-elements-vue/components/divider": [
       "DividerComponent"
@@ -2751,6 +3172,11 @@
       "FileUploadComponent",
       "FileUploadItemComponent"
     ],
+    "@pixel-brewery/mosaik-elements-vue/components/files": [
+      "FileComponent",
+      "FileSourceComponent",
+      "FilesComponent"
+    ],
     "@pixel-brewery/mosaik-elements-vue/components/flip": [
       "FlipComponent"
     ],
@@ -2792,6 +3218,7 @@
       "FooterItemGroupComponent"
     ],
     "@pixel-brewery/mosaik-elements-vue/components/forms": [
+      "DynamicFormComponent",
       "FormComponent",
       "FormFieldComponent"
     ],
@@ -2843,8 +3270,18 @@
     "@pixel-brewery/mosaik-elements-vue/components/image": [
       "ImageComponent"
     ],
+    "@pixel-brewery/mosaik-elements-vue/components/image-cropper": [
+      "ImageCropperComponent"
+    ],
+    "@pixel-brewery/mosaik-elements-vue/components/image-editor": [
+      "ImageEditorComponent",
+      "ImageEditorToolboxComponent"
+    ],
     "@pixel-brewery/mosaik-elements-vue/components/indicator": [
       "IndicatorComponent"
+    ],
+    "@pixel-brewery/mosaik-elements-vue/components/infinite-grid": [
+      "InfiniteGridComponent"
     ],
     "@pixel-brewery/mosaik-elements-vue/components/jumbotron": [
       "JumbotronComponent",
@@ -2926,6 +3363,9 @@
     "@pixel-brewery/mosaik-elements-vue/components/paginator": [
       "PaginatorComponent"
     ],
+    "@pixel-brewery/mosaik-elements-vue/components/pane-switch": [
+      "PaneSwitchComponent"
+    ],
     "@pixel-brewery/mosaik-elements-vue/components/parallax": [
       "ParallaxComponent"
     ],
@@ -2958,6 +3398,9 @@
     "@pixel-brewery/mosaik-elements-vue/components/pip": [
       "PipComponent"
     ],
+    "@pixel-brewery/mosaik-elements-vue/components/pixel-transition": [
+      "PixelTransitionComponent"
+    ],
     "@pixel-brewery/mosaik-elements-vue/components/placeholder": [
       "PlaceholderComponent"
     ],
@@ -2971,6 +3414,9 @@
     ],
     "@pixel-brewery/mosaik-elements-vue/components/press-button": [
       "PressButtonComponent"
+    ],
+    "@pixel-brewery/mosaik-elements-vue/components/prize-wheel": [
+      "PrizeWheelComponent"
     ],
     "@pixel-brewery/mosaik-elements-vue/components/progress-bar": [
       "ProgressBarComponent"
@@ -3034,18 +3480,23 @@
     "@pixel-brewery/mosaik-elements-vue/components/scheduler": [
       "SchedulerAgendaDateHeaderComponent",
       "SchedulerBlockComponent",
+      "SchedulerCategoryComponent",
       "SchedulerCellContentComponent",
       "SchedulerComponent",
       "SchedulerDayHeaderComponent",
       "SchedulerEventComponent",
       "SchedulerEventContentComponent",
       "SchedulerHeaderComponent",
+      "SchedulerLegendComponent",
+      "SchedulerMoreContentComponent",
+      "SchedulerQuickInfoComponent",
       "SchedulerResourceAreaHeaderComponent",
       "SchedulerResourceColumnHeaderComponent",
       "SchedulerResourceComponent",
       "SchedulerResourceGroupComponent",
       "SchedulerResourceRowComponent",
       "SchedulerSelectionToolbarComponent",
+      "SchedulerSlotComponent",
       "SchedulerTimeLabelComponent",
       "SchedulerTimelineHeaderComponent",
       "SchedulerViewComponent",
@@ -3060,6 +3511,11 @@
     ],
     "@pixel-brewery/mosaik-elements-vue/components/search-box": [
       "SearchboxComponent"
+    ],
+    "@pixel-brewery/mosaik-elements-vue/components/section": [
+      "SectionComponent",
+      "SectionContentComponent",
+      "SectionHeaderComponent"
     ],
     "@pixel-brewery/mosaik-elements-vue/components/segment": [
       "SegmentComponent",
@@ -3102,6 +3558,9 @@
     "@pixel-brewery/mosaik-elements-vue/components/skeleton": [
       "SkeletonComponent"
     ],
+    "@pixel-brewery/mosaik-elements-vue/components/slide-button": [
+      "SlideButtonComponent"
+    ],
     "@pixel-brewery/mosaik-elements-vue/components/slider": [
       "SliderComponent"
     ],
@@ -3132,11 +3591,21 @@
     "@pixel-brewery/mosaik-elements-vue/components/sticky": [
       "StickyComponent"
     ],
+    "@pixel-brewery/mosaik-elements-vue/components/stories": [
+      "StoriesComponent",
+      "StoriesGroupComponent",
+      "StoriesItemComponent",
+      "StoriesTrayComponent",
+      "StoriesTrayItemComponent"
+    ],
     "@pixel-brewery/mosaik-elements-vue/components/success": [
       "SuccessStateComponent"
     ],
     "@pixel-brewery/mosaik-elements-vue/components/summary": [
       "SummaryComponent"
+    ],
+    "@pixel-brewery/mosaik-elements-vue/components/swap": [
+      "SwapComponent"
     ],
     "@pixel-brewery/mosaik-elements-vue/components/swipe": [
       "SwipeComponent"
@@ -3167,11 +3636,17 @@
       "TableHeaderComponent",
       "TableHeaderRowComponent"
     ],
+    "@pixel-brewery/mosaik-elements-vue/components/tag-pile": [
+      "TagPileComponent"
+    ],
     "@pixel-brewery/mosaik-elements-vue/components/text": [
       "TextComponent"
     ],
     "@pixel-brewery/mosaik-elements-vue/components/text-box": [
       "TextboxComponent"
+    ],
+    "@pixel-brewery/mosaik-elements-vue/components/text-diff": [
+      "TextDiffComponent"
     ],
     "@pixel-brewery/mosaik-elements-vue/components/text-effect": [
       "TextEffectComponent"
@@ -3218,7 +3693,8 @@
     ],
     "@pixel-brewery/mosaik-elements-vue/components/toast": [
       "ToastActionsComponent",
-      "ToastComponent"
+      "ToastComponent",
+      "ToastStackComponent"
     ],
     "@pixel-brewery/mosaik-elements-vue/components/toggle-button": [
       "ToggleButtonComponent",
@@ -3241,6 +3717,9 @@
       "TourComponent",
       "TourNavComponent",
       "TourStepComponent"
+    ],
+    "@pixel-brewery/mosaik-elements-vue/components/translation-box": [
+      "TranslationboxComponent"
     ],
     "@pixel-brewery/mosaik-elements-vue/components/tree": [
       "TreeComponent",
@@ -3272,23 +3751,30 @@
       "MosaikAbsolute",
       "MosaikAbsoluteItem",
       "MosaikActionbar",
+      "MosaikActionbarButton",
+      "MosaikActionbarFlyout",
       "MosaikActionbarGroup",
       "MosaikActionbarItem",
+      "MosaikActionbarOptionGrid",
+      "MosaikActionbarOptionGridItem",
       "MosaikActionbarSeparator",
       "MosaikAnchor",
       "MosaikApp",
       "MosaikAppHeader",
       "MosaikAttachmentChatTool",
       "MosaikAudio",
+      "MosaikAudioVisualizer",
       "MosaikAutocompletebox",
       "MosaikAvatar",
       "MosaikAvatarGroup",
+      "MosaikBackTop",
       "MosaikBackdrop",
       "MosaikBadge",
       "MosaikBanner",
       "MosaikBannerGroup",
       "MosaikBannerHeader",
       "MosaikBannerSubHeader",
+      "MosaikBarcode",
       "MosaikBeam",
       "MosaikBox",
       "MosaikBreadcrumb",
@@ -3303,6 +3789,7 @@
       "MosaikCalendarItem",
       "MosaikCalendarSubHeader",
       "MosaikCamera",
+      "MosaikCaptcha",
       "MosaikCard",
       "MosaikCardActions",
       "MosaikCardContent",
@@ -3316,15 +3803,30 @@
       "MosaikCell",
       "MosaikCellGroup",
       "MosaikChat",
+      "MosaikChatCodeBlock",
       "MosaikChatHeader",
       "MosaikChatMarker",
       "MosaikChatMessage",
+      "MosaikChatMessageAction",
+      "MosaikChatMessageApproval",
       "MosaikChatMessageAvatar",
+      "MosaikChatMessageBranch",
       "MosaikChatMessageDivider",
+      "MosaikChatMessageFeedback",
+      "MosaikChatMessageMarkdown",
       "MosaikChatMessageReaction",
+      "MosaikChatMessageReasoning",
+      "MosaikChatMessageSource",
+      "MosaikChatMessageSources",
+      "MosaikChatMessageStep",
+      "MosaikChatMessageSteps",
       "MosaikChatPromptBox",
       "MosaikChatPromptBoxAttachmentList",
       "MosaikChatPromptBoxQueue",
+      "MosaikChatQuestion",
+      "MosaikChatQuestionOption",
+      "MosaikChatQuestions",
+      "MosaikChatSuggestion",
       "MosaikCheckbox",
       "MosaikCheckboxGroup",
       "MosaikCheckmark",
@@ -3356,12 +3858,20 @@
       "MosaikComboItemGroup",
       "MosaikComboItemVisual",
       "MosaikComment",
+      "MosaikCompound",
       "MosaikCompoundButton",
+      "MosaikCompoundItem",
+      "MosaikConditionGroup",
+      "MosaikContextMenu",
+      "MosaikContour",
       "MosaikCookiesConsent",
+      "MosaikCursor",
       "MosaikCursorEffect",
+      "MosaikDataCompound",
       "MosaikDataList",
       "MosaikDataTable",
       "MosaikDataTree",
+      "MosaikDatabox",
       "MosaikDatebox",
       "MosaikDatetimebox",
       "MosaikDesigner",
@@ -3378,6 +3888,7 @@
       "MosaikDialogHeaderText",
       "MosaikDisclosure",
       "MosaikDismiss",
+      "MosaikDither",
       "MosaikDivider",
       "MosaikDockPanel",
       "MosaikDot",
@@ -3397,6 +3908,7 @@
       "MosaikDropdownButton",
       "MosaikDropdownPanel",
       "MosaikDurationbox",
+      "MosaikDynamicForm",
       "MosaikElevation",
       "MosaikEmoji",
       "MosaikEmptyState",
@@ -3412,10 +3924,13 @@
       "MosaikExpanderSubHeader",
       "MosaikFab",
       "MosaikFabGroup",
+      "MosaikFile",
       "MosaikFilePicker",
+      "MosaikFileSource",
       "MosaikFileUpload",
       "MosaikFileUploadItem",
       "MosaikFilebox",
+      "MosaikFiles",
       "MosaikFlip",
       "MosaikFloating",
       "MosaikFloatingTrigger",
@@ -3443,7 +3958,11 @@
       "MosaikIcon",
       "MosaikIllustration",
       "MosaikImage",
+      "MosaikImageCropper",
+      "MosaikImageEditor",
+      "MosaikImageEditorToolbox",
       "MosaikIndicator",
+      "MosaikInfiniteGrid",
       "MosaikJumbotron",
       "MosaikJumbotronHeader",
       "MosaikJumbotronSubHeader",
@@ -3482,6 +4001,7 @@
       "MosaikPagePreHeader",
       "MosaikPagemenu",
       "MosaikPaginator",
+      "MosaikPaneSwitch",
       "MosaikParallax",
       "MosaikParticles",
       "MosaikPasswordStrengthMeter",
@@ -3492,12 +4012,14 @@
       "MosaikPerspective",
       "MosaikPinbox",
       "MosaikPip",
+      "MosaikPixelTransition",
       "MosaikPlaceholder",
       "MosaikPopup",
       "MosaikPortal",
       "MosaikPortalHost",
       "MosaikPortalProjection",
       "MosaikPressButton",
+      "MosaikPrizeWheel",
       "MosaikProgressBar",
       "MosaikProgressRing",
       "MosaikPromptBox",
@@ -3524,17 +4046,22 @@
       "MosaikScheduler",
       "MosaikSchedulerAgendaDateHeader",
       "MosaikSchedulerBlock",
+      "MosaikSchedulerCategory",
       "MosaikSchedulerCellContent",
       "MosaikSchedulerDayHeader",
       "MosaikSchedulerEvent",
       "MosaikSchedulerEventContent",
       "MosaikSchedulerHeader",
+      "MosaikSchedulerLegend",
+      "MosaikSchedulerMoreContent",
+      "MosaikSchedulerQuickInfo",
       "MosaikSchedulerResource",
       "MosaikSchedulerResourceAreaHeader",
       "MosaikSchedulerResourceColumnHeader",
       "MosaikSchedulerResourceGroup",
       "MosaikSchedulerResourceRow",
       "MosaikSchedulerSelectionToolbar",
+      "MosaikSchedulerSlot",
       "MosaikSchedulerTimeLabel",
       "MosaikSchedulerTimelineHeader",
       "MosaikSchedulerView",
@@ -3543,6 +4070,9 @@
       "MosaikScroll",
       "MosaikScrubSlider",
       "MosaikSearchbox",
+      "MosaikSection",
+      "MosaikSectionContent",
+      "MosaikSectionHeader",
       "MosaikSegment",
       "MosaikSegmentBar",
       "MosaikSegmentBarItem",
@@ -3562,6 +4092,7 @@
       "MosaikSheetHeaderSubText",
       "MosaikSheetHeaderText",
       "MosaikSkeleton",
+      "MosaikSlideButton",
       "MosaikSlider",
       "MosaikSlider2",
       "MosaikSlider2Thumb",
@@ -3572,9 +4103,15 @@
       "MosaikStepper",
       "MosaikStepperItem",
       "MosaikSticky",
+      "MosaikStories",
+      "MosaikStoriesGroup",
+      "MosaikStoriesItem",
+      "MosaikStoriesTray",
+      "MosaikStoriesTrayItem",
       "MosaikSuccessState",
       "MosaikSuggestionMenu",
       "MosaikSummary",
+      "MosaikSwap",
       "MosaikSwipe",
       "MosaikTab",
       "MosaikTabGroupItem",
@@ -3596,7 +4133,9 @@
       "MosaikTableHeader",
       "MosaikTableHeaderCell",
       "MosaikTableHeaderRow",
+      "MosaikTagPile",
       "MosaikText",
+      "MosaikTextDiff",
       "MosaikTextEffect",
       "MosaikTextFormat",
       "MosaikTextbox",
@@ -3618,6 +4157,7 @@
       "MosaikTimelineSeparator",
       "MosaikToast",
       "MosaikToastActions",
+      "MosaikToastStack",
       "MosaikToggleButton",
       "MosaikToggleButtonGroup",
       "MosaikToggleSwitch",
@@ -3628,6 +4168,7 @@
       "MosaikTourAnchor",
       "MosaikTourNav",
       "MosaikTourStep",
+      "MosaikTranslationbox",
       "MosaikTree",
       "MosaikTreeItem",
       "MosaikUpdownSpinner",
@@ -3646,8 +4187,12 @@
     ],
     "@pixel-brewery/mosaik-elements-svelte/components/actionbar": [
       "MosaikActionbar",
+      "MosaikActionbarButton",
+      "MosaikActionbarFlyout",
       "MosaikActionbarGroup",
       "MosaikActionbarItem",
+      "MosaikActionbarOptionGrid",
+      "MosaikActionbarOptionGridItem",
       "MosaikActionbarSeparator"
     ],
     "@pixel-brewery/mosaik-elements-svelte/components/anchor": [
@@ -3656,12 +4201,18 @@
     "@pixel-brewery/mosaik-elements-svelte/components/audio": [
       "MosaikAudio"
     ],
+    "@pixel-brewery/mosaik-elements-svelte/components/audio-visualizer": [
+      "MosaikAudioVisualizer"
+    ],
     "@pixel-brewery/mosaik-elements-svelte/components/auto-complete-box": [
       "MosaikAutocompletebox"
     ],
     "@pixel-brewery/mosaik-elements-svelte/components/avatar": [
       "MosaikAvatar",
       "MosaikAvatarGroup"
+    ],
+    "@pixel-brewery/mosaik-elements-svelte/components/back-top": [
+      "MosaikBackTop"
     ],
     "@pixel-brewery/mosaik-elements-svelte/components/backdrop": [
       "MosaikBackdrop"
@@ -3676,6 +4227,9 @@
     ],
     "@pixel-brewery/mosaik-elements-svelte/components/banner-group": [
       "MosaikBannerGroup"
+    ],
+    "@pixel-brewery/mosaik-elements-svelte/components/barcode": [
+      "MosaikBarcode"
     ],
     "@pixel-brewery/mosaik-elements-svelte/components/beam": [
       "MosaikBeam"
@@ -3708,6 +4262,9 @@
     ],
     "@pixel-brewery/mosaik-elements-svelte/components/camera": [
       "MosaikCamera"
+    ],
+    "@pixel-brewery/mosaik-elements-svelte/components/captcha": [
+      "MosaikCaptcha"
     ],
     "@pixel-brewery/mosaik-elements-svelte/components/card": [
       "MosaikCard",
@@ -3753,15 +4310,30 @@
     "@pixel-brewery/mosaik-elements-svelte/components/chat": [
       "MosaikAttachmentChatTool",
       "MosaikChat",
+      "MosaikChatCodeBlock",
       "MosaikChatHeader",
       "MosaikChatMarker",
       "MosaikChatMessage",
+      "MosaikChatMessageAction",
+      "MosaikChatMessageApproval",
       "MosaikChatMessageAvatar",
+      "MosaikChatMessageBranch",
       "MosaikChatMessageDivider",
+      "MosaikChatMessageFeedback",
+      "MosaikChatMessageMarkdown",
       "MosaikChatMessageReaction",
+      "MosaikChatMessageReasoning",
+      "MosaikChatMessageSource",
+      "MosaikChatMessageSources",
+      "MosaikChatMessageStep",
+      "MosaikChatMessageSteps",
       "MosaikChatPromptBox",
       "MosaikChatPromptBoxAttachmentList",
       "MosaikChatPromptBoxQueue",
+      "MosaikChatQuestion",
+      "MosaikChatQuestionOption",
+      "MosaikChatQuestions",
+      "MosaikChatSuggestion",
       "MosaikMention",
       "MosaikMentionText",
       "MosaikReactionChatTool",
@@ -3833,14 +4405,36 @@
     "@pixel-brewery/mosaik-elements-svelte/components/comment": [
       "MosaikComment"
     ],
+    "@pixel-brewery/mosaik-elements-svelte/components/compound": [
+      "MosaikCompound",
+      "MosaikCompoundItem"
+    ],
     "@pixel-brewery/mosaik-elements-svelte/components/compound-button": [
       "MosaikCompoundButton"
+    ],
+    "@pixel-brewery/mosaik-elements-svelte/components/condition-group": [
+      "MosaikConditionGroup"
+    ],
+    "@pixel-brewery/mosaik-elements-svelte/components/context-menu": [
+      "MosaikContextMenu"
+    ],
+    "@pixel-brewery/mosaik-elements-svelte/components/contour": [
+      "MosaikContour"
     ],
     "@pixel-brewery/mosaik-elements-svelte/components/cookie-consent": [
       "MosaikCookiesConsent"
     ],
+    "@pixel-brewery/mosaik-elements-svelte/components/cursor": [
+      "MosaikCursor"
+    ],
     "@pixel-brewery/mosaik-elements-svelte/components/cursor-effect": [
       "MosaikCursorEffect"
+    ],
+    "@pixel-brewery/mosaik-elements-svelte/components/data-box": [
+      "MosaikDatabox"
+    ],
+    "@pixel-brewery/mosaik-elements-svelte/components/data-compound": [
+      "MosaikDataCompound"
     ],
     "@pixel-brewery/mosaik-elements-svelte/components/data-list": [
       "MosaikDataList"
@@ -3878,6 +4472,9 @@
     ],
     "@pixel-brewery/mosaik-elements-svelte/components/dismiss": [
       "MosaikDismiss"
+    ],
+    "@pixel-brewery/mosaik-elements-svelte/components/dither": [
+      "MosaikDither"
     ],
     "@pixel-brewery/mosaik-elements-svelte/components/divider": [
       "MosaikDivider"
@@ -3951,6 +4548,11 @@
       "MosaikFileUpload",
       "MosaikFileUploadItem"
     ],
+    "@pixel-brewery/mosaik-elements-svelte/components/files": [
+      "MosaikFile",
+      "MosaikFileSource",
+      "MosaikFiles"
+    ],
     "@pixel-brewery/mosaik-elements-svelte/components/flip": [
       "MosaikFlip"
     ],
@@ -3991,6 +4593,7 @@
       "MosaikFooterItemGroup"
     ],
     "@pixel-brewery/mosaik-elements-svelte/components/forms": [
+      "MosaikDynamicForm",
       "MosaikForm",
       "MosaikFormField"
     ],
@@ -4040,8 +4643,18 @@
     "@pixel-brewery/mosaik-elements-svelte/components/image": [
       "MosaikImage"
     ],
+    "@pixel-brewery/mosaik-elements-svelte/components/image-cropper": [
+      "MosaikImageCropper"
+    ],
+    "@pixel-brewery/mosaik-elements-svelte/components/image-editor": [
+      "MosaikImageEditor",
+      "MosaikImageEditorToolbox"
+    ],
     "@pixel-brewery/mosaik-elements-svelte/components/indicator": [
       "MosaikIndicator"
+    ],
+    "@pixel-brewery/mosaik-elements-svelte/components/infinite-grid": [
+      "MosaikInfiniteGrid"
     ],
     "@pixel-brewery/mosaik-elements-svelte/components/jumbotron": [
       "MosaikJumbotron",
@@ -4122,6 +4735,9 @@
     "@pixel-brewery/mosaik-elements-svelte/components/paginator": [
       "MosaikPaginator"
     ],
+    "@pixel-brewery/mosaik-elements-svelte/components/pane-switch": [
+      "MosaikPaneSwitch"
+    ],
     "@pixel-brewery/mosaik-elements-svelte/components/parallax": [
       "MosaikParallax"
     ],
@@ -4153,6 +4769,9 @@
     "@pixel-brewery/mosaik-elements-svelte/components/pip": [
       "MosaikPip"
     ],
+    "@pixel-brewery/mosaik-elements-svelte/components/pixel-transition": [
+      "MosaikPixelTransition"
+    ],
     "@pixel-brewery/mosaik-elements-svelte/components/placeholder": [
       "MosaikPlaceholder"
     ],
@@ -4166,6 +4785,9 @@
     ],
     "@pixel-brewery/mosaik-elements-svelte/components/press-button": [
       "MosaikPressButton"
+    ],
+    "@pixel-brewery/mosaik-elements-svelte/components/prize-wheel": [
+      "MosaikPrizeWheel"
     ],
     "@pixel-brewery/mosaik-elements-svelte/components/progress-bar": [
       "MosaikProgressBar"
@@ -4229,17 +4851,22 @@
       "MosaikScheduler",
       "MosaikSchedulerAgendaDateHeader",
       "MosaikSchedulerBlock",
+      "MosaikSchedulerCategory",
       "MosaikSchedulerCellContent",
       "MosaikSchedulerDayHeader",
       "MosaikSchedulerEvent",
       "MosaikSchedulerEventContent",
       "MosaikSchedulerHeader",
+      "MosaikSchedulerLegend",
+      "MosaikSchedulerMoreContent",
+      "MosaikSchedulerQuickInfo",
       "MosaikSchedulerResource",
       "MosaikSchedulerResourceAreaHeader",
       "MosaikSchedulerResourceColumnHeader",
       "MosaikSchedulerResourceGroup",
       "MosaikSchedulerResourceRow",
       "MosaikSchedulerSelectionToolbar",
+      "MosaikSchedulerSlot",
       "MosaikSchedulerTimeLabel",
       "MosaikSchedulerTimelineHeader",
       "MosaikSchedulerView",
@@ -4254,6 +4881,11 @@
     ],
     "@pixel-brewery/mosaik-elements-svelte/components/search-box": [
       "MosaikSearchbox"
+    ],
+    "@pixel-brewery/mosaik-elements-svelte/components/section": [
+      "MosaikSection",
+      "MosaikSectionContent",
+      "MosaikSectionHeader"
     ],
     "@pixel-brewery/mosaik-elements-svelte/components/segment": [
       "MosaikSegment",
@@ -4295,6 +4927,9 @@
     "@pixel-brewery/mosaik-elements-svelte/components/skeleton": [
       "MosaikSkeleton"
     ],
+    "@pixel-brewery/mosaik-elements-svelte/components/slide-button": [
+      "MosaikSlideButton"
+    ],
     "@pixel-brewery/mosaik-elements-svelte/components/slider": [
       "MosaikSlider"
     ],
@@ -4324,11 +4959,21 @@
     "@pixel-brewery/mosaik-elements-svelte/components/sticky": [
       "MosaikSticky"
     ],
+    "@pixel-brewery/mosaik-elements-svelte/components/stories": [
+      "MosaikStories",
+      "MosaikStoriesGroup",
+      "MosaikStoriesItem",
+      "MosaikStoriesTray",
+      "MosaikStoriesTrayItem"
+    ],
     "@pixel-brewery/mosaik-elements-svelte/components/success": [
       "MosaikSuccessState"
     ],
     "@pixel-brewery/mosaik-elements-svelte/components/summary": [
       "MosaikSummary"
+    ],
+    "@pixel-brewery/mosaik-elements-svelte/components/swap": [
+      "MosaikSwap"
     ],
     "@pixel-brewery/mosaik-elements-svelte/components/swipe": [
       "MosaikSwipe"
@@ -4359,11 +5004,17 @@
       "MosaikTableHeaderCell",
       "MosaikTableHeaderRow"
     ],
+    "@pixel-brewery/mosaik-elements-svelte/components/tag-pile": [
+      "MosaikTagPile"
+    ],
     "@pixel-brewery/mosaik-elements-svelte/components/text": [
       "MosaikText"
     ],
     "@pixel-brewery/mosaik-elements-svelte/components/text-box": [
       "MosaikTextbox"
+    ],
+    "@pixel-brewery/mosaik-elements-svelte/components/text-diff": [
+      "MosaikTextDiff"
     ],
     "@pixel-brewery/mosaik-elements-svelte/components/text-effect": [
       "MosaikTextEffect"
@@ -4410,7 +5061,8 @@
     ],
     "@pixel-brewery/mosaik-elements-svelte/components/toast": [
       "MosaikToast",
-      "MosaikToastActions"
+      "MosaikToastActions",
+      "MosaikToastStack"
     ],
     "@pixel-brewery/mosaik-elements-svelte/components/toggle-button": [
       "MosaikToggleButton",
@@ -4433,6 +5085,9 @@
       "MosaikTourAnchor",
       "MosaikTourNav",
       "MosaikTourStep"
+    ],
+    "@pixel-brewery/mosaik-elements-svelte/components/translation-box": [
+      "MosaikTranslationbox"
     ],
     "@pixel-brewery/mosaik-elements-svelte/components/tree": [
       "MosaikTree",
@@ -4463,58 +5118,79 @@
     "@pixel-brewery/mosaik-elements-angular": [
       "ABSOLUTE_DEFAULT_PROPS",
       "ABSOLUTE_ITEM_DEFAULT_PROPS",
+      "ACTIONBAR_BUTTON_DEFAULT_PROPS",
       "ACTIONBAR_DEFAULT_PROPS",
+      "ACTIONBAR_FLYOUT_DEFAULT_PROPS",
       "ACTIONBAR_GROUP_DEFAULT_PROPS",
+      "ACTIONBAR_INTL",
       "ACTIONBAR_ITEM_DEFAULT_PROPS",
+      "ACTIONBAR_OPTION_GRID_DEFAULT_PROPS",
+      "ACTIONBAR_OPTION_GRID_ITEM_DEFAULT_PROPS",
       "ACTIONBAR_SEPARATOR_DEFAULT_PROPS",
       "ANCHOR_DEFAULT_PROPS",
       "APP_DEFAULT_PROPS",
       "APP_HEADER_DEFAULT_PROPS",
+      "APP_HEADER_INTL",
       "ATTACHMENT_CHAT_TOOL_DEFAULT_PROPS",
       "ATTACHMENT_CHAT_TOOL_INTL",
       "AUDIO_DEFAULT_PROPS",
+      "AUDIO_INTL",
+      "AUDIO_VISUALIZER_DEFAULT_PROPS",
       "AUTO_COMPLETE_BOX_DEFAULT_PROPS",
       "AUTO_COMPLETE_BOX_INTL",
       "AVATAR_DEFAULT_PROPS",
       "AVATAR_GROUP_DEFAULT_PROPS",
+      "AVATAR_GROUP_INTL",
       "AbsoluteComponent",
       "AbsoluteItemComponent",
+      "ActionbarButtonComponent",
       "ActionbarComponent",
+      "ActionbarFlyoutComponent",
       "ActionbarGroupComponent",
       "ActionbarItemComponent",
+      "ActionbarOptionGridComponent",
+      "ActionbarOptionGridItemComponent",
       "ActionbarSeparatorComponent",
       "AnchorComponent",
+      "AnchoredPopupDirective",
       "AnimateDirective",
       "AnimationRegistry",
       "AppComponent",
       "AppHeaderComponent",
       "AttachmentChatToolComponent",
       "AudioComponent",
+      "AudioVisualizerComponent",
       "AutoCompleteBoxComponent",
       "AvatarComponent",
       "AvatarGroupComponent",
       "BACKDROP_DEFAULT_PROPS",
+      "BACK_TOP_DEFAULT_PROPS",
+      "BACK_TOP_INTL",
       "BADGE_DEFAULT_PROPS",
       "BANNER_DEFAULT_PROPS",
       "BANNER_GROUP_DEFAULT_PROPS",
       "BANNER_GROUP_INTL",
       "BANNER_HEADER_DEFAULT_PROPS",
       "BANNER_SUB_HEADER_DEFAULT_PROPS",
+      "BARCODE_DEFAULT_PROPS",
       "BEAM_DEFAULT_PROPS",
       "BOX_DEFAULT_PROPS",
       "BREADCRUMB_DEFAULT_PROPS",
+      "BREADCRUMB_INTL",
       "BREADCRUMB_ITEM_DEFAULT_PROPS",
       "BREAKPOINT_CONTAINER_DEFAULT_PROPS",
       "BUBBLES_DEFAULT_PROPS",
       "BUSY_STATE_DEFAULT_PROPS",
       "BUTTON_DEFAULT_PROPS",
       "BUTTON_GROUP_DEFAULT_PROPS",
+      "BackTopComponent",
       "BackdropComponent",
       "BadgeComponent",
       "BannerComponent",
       "BannerGroupComponent",
       "BannerHeaderComponent",
       "BannerSubHeaderComponent",
+      "BarcodeComponent",
       "BeamComponent",
       "BoxComponent",
       "BreadcrumbComponent",
@@ -4533,6 +5209,8 @@
       "CALENDAR_ITEM_DEFAULT_PROPS",
       "CALENDAR_SUB_HEADER_DEFAULT_PROPS",
       "CAMERA_DEFAULT_PROPS",
+      "CAPTCHA_DEFAULT_PROPS",
+      "CAPTCHA_INTL",
       "CARD_ACTIONS_DEFAULT_PROPS",
       "CARD_CONTENT_DEFAULT_PROPS",
       "CARD_DEFAULT_PROPS",
@@ -4547,19 +5225,49 @@
       "CAROUSEL_ITEM_DEFAULT_PROPS",
       "CELL_DEFAULT_PROPS",
       "CELL_GROUP_DEFAULT_PROPS",
+      "CHAT_CODE_BLOCK_DEFAULT_PROPS",
+      "CHAT_CODE_BLOCK_INTL",
       "CHAT_DEFAULT_PROPS",
       "CHAT_HEADER_DEFAULT_PROPS",
       "CHAT_INTL",
       "CHAT_MARKER_DEFAULT_PROPS",
+      "CHAT_MESSAGE_ACTION_DEFAULT_PROPS",
+      "CHAT_MESSAGE_ACTION_INTL",
+      "CHAT_MESSAGE_APPROVAL_DEFAULT_PROPS",
+      "CHAT_MESSAGE_APPROVAL_INTL",
       "CHAT_MESSAGE_AVATAR_DEFAULT_PROPS",
+      "CHAT_MESSAGE_BRANCH_DEFAULT_PROPS",
+      "CHAT_MESSAGE_BRANCH_INTL",
       "CHAT_MESSAGE_DEFAULT_PROPS",
       "CHAT_MESSAGE_DIVIDER_DEFAULT_PROPS",
+      "CHAT_MESSAGE_FEEDBACK_DEFAULT_PROPS",
+      "CHAT_MESSAGE_FEEDBACK_INTL",
+      "CHAT_MESSAGE_MARKDOWN_DEFAULT_PROPS",
       "CHAT_MESSAGE_REACTION_DEFAULT_PROPS",
+      "CHAT_MESSAGE_REACTION_INTL",
+      "CHAT_MESSAGE_REASONING_DEFAULT_PROPS",
+      "CHAT_MESSAGE_REASONING_INTL",
+      "CHAT_MESSAGE_SOURCES_DEFAULT_PROPS",
+      "CHAT_MESSAGE_SOURCES_INTL",
+      "CHAT_MESSAGE_SOURCE_DEFAULT_PROPS",
+      "CHAT_MESSAGE_SOURCE_INTL",
+      "CHAT_MESSAGE_STEPS_DEFAULT_PROPS",
+      "CHAT_MESSAGE_STEPS_INTL",
+      "CHAT_MESSAGE_STEP_DEFAULT_PROPS",
+      "CHAT_MESSAGE_STEP_INTL",
       "CHAT_PROMPT_BOX_ATTACHMENT_LIST_DEFAULT_PROPS",
+      "CHAT_PROMPT_BOX_ATTACHMENT_LIST_INTL",
       "CHAT_PROMPT_BOX_DEFAULT_PROPS",
       "CHAT_PROMPT_BOX_INTL",
       "CHAT_PROMPT_BOX_QUEUE_DEFAULT_PROPS",
       "CHAT_PROMPT_BOX_QUEUE_INTL",
+      "CHAT_QUESTIONS_DEFAULT_PROPS",
+      "CHAT_QUESTIONS_INTL",
+      "CHAT_QUESTION_DEFAULT_PROPS",
+      "CHAT_QUESTION_INTL",
+      "CHAT_QUESTION_OPTION_DEFAULT_PROPS",
+      "CHAT_QUESTION_OPTION_INTL",
+      "CHAT_SUGGESTION_DEFAULT_PROPS",
       "CHECKBOX_DEFAULT_PROPS",
       "CHECKMARK_DEFAULT_PROPS",
       "CHECK_BOX_GROUP_DEFAULT_PROPS",
@@ -4567,12 +5275,14 @@
       "CHIP_BOX_INTL",
       "CHIP_DEFAULT_PROPS",
       "CHIP_GROUP_DEFAULT_PROPS",
+      "CHIP_INTL",
       "CHOICE_DEFAULT_PROPS",
       "CHOICE_GROUP_DEFAULT_PROPS",
       "CHOICE_GROUP_HEADER_DEFAULT_PROPS",
       "CLICKABLE_DEFAULT_PROPS",
       "CODE_DEFAULT_PROPS",
       "COLOR_AREA_DEFAULT_PROPS",
+      "COLOR_AREA_INTL",
       "COLOR_BOX_DEFAULT_PROPS",
       "COLOR_BOX_INTL",
       "COLOR_EDITOR_ALPHA_SLIDER_DEFAULT_PROPS",
@@ -4594,6 +5304,7 @@
       "COLOR_PICKER_DEFAULT_PROPS",
       "COLOR_PICKER_INTL",
       "COLOR_SLIDER_DEFAULT_PROPS",
+      "COLOR_SLIDER_INTL",
       "COLOR_SWATCH_DEFAULT_PROPS",
       "COLOR_SWATCH_GROUP_DEFAULT_PROPS",
       "COLOR_THUMB_DEFAULT_PROPS",
@@ -4604,8 +5315,16 @@
       "COMBO_ITEM_VISUAL_DEFAULT_PROPS",
       "COMMENT_DEFAULT_PROPS",
       "COMPOUND_BUTTON_DEFAULT_PROPS",
+      "COMPOUND_DEFAULT_PROPS",
+      "COMPOUND_INTL",
+      "COMPOUND_ITEM_DEFAULT_PROPS",
+      "CONDITION_GROUP_DEFAULT_PROPS",
+      "CONDITION_GROUP_INTL",
+      "CONTEXT_MENU_DEFAULT_PROPS",
+      "CONTOUR_DEFAULT_PROPS",
       "COOKIES_CONSENT_DEFAULT_PROPS",
       "COOKIES_CONSENT_INTL",
+      "CURSOR_DEFAULT_PROPS",
       "CURSOR_EFFECT_DEFAULT_PROPS",
       "CalendarComponent",
       "CalendarHeaderComponent",
@@ -4613,6 +5332,7 @@
       "CalendarSubHeaderComponent",
       "CameraComponent",
       "Cancel",
+      "CaptchaComponent",
       "CardActionsComponent",
       "CardComponent",
       "CardContentComponent",
@@ -4627,16 +5347,31 @@
       "CellComponent",
       "CellDefDirective",
       "CellGroupComponent",
+      "ChatCodeBlockComponent",
       "ChatComponent",
       "ChatHeaderComponent",
       "ChatMarkerComponent",
+      "ChatMessageActionComponent",
+      "ChatMessageApprovalComponent",
       "ChatMessageAvatarComponent",
+      "ChatMessageBranchComponent",
       "ChatMessageComponent",
       "ChatMessageDividerComponent",
+      "ChatMessageFeedbackComponent",
+      "ChatMessageMarkdownComponent",
       "ChatMessageReactionComponent",
+      "ChatMessageReasoningComponent",
+      "ChatMessageSourceComponent",
+      "ChatMessageSourcesComponent",
+      "ChatMessageStepComponent",
+      "ChatMessageStepsComponent",
       "ChatPromptBoxAttachmentListComponent",
       "ChatPromptBoxComponent",
       "ChatPromptBoxQueueComponent",
+      "ChatQuestionComponent",
+      "ChatQuestionOptionComponent",
+      "ChatQuestionsComponent",
+      "ChatSuggestionComponent",
       "CheckBoxGroupComponent",
       "CheckboxComponent",
       "CheckmarkComponent",
@@ -4670,8 +5405,21 @@
       "ComboItemVisualComponent",
       "CommentComponent",
       "CompoundButtonComponent",
+      "CompoundComponent",
+      "CompoundItemComponent",
+      "ConditionGroupComponent",
+      "ContextMenuComponent",
+      "ContextMenuContentDirective",
+      "ContextMenuTriggerDirective",
+      "ContextMenuValueDirective",
+      "ContourComponent",
       "CookiesConsentComponent",
+      "CursorComponent",
       "CursorEffectComponent",
+      "DATA_BOX_DEFAULT_PROPS",
+      "DATA_BOX_INTL",
+      "DATA_COMPOUND_DEFAULT_PROPS",
+      "DATA_COMPOUND_INTL",
       "DATA_LIST_DEFAULT_PROPS",
       "DATA_LIST_INTL",
       "DATA_TABLE_DEFAULT_PROPS",
@@ -4683,6 +5431,7 @@
       "DATE_TIME_BOX_DEFAULT_PROPS",
       "DATE_TIME_BOX_INTL",
       "DESIGNER_CANVAS_DEFAULT_PROPS",
+      "DESIGNER_CANVAS_INTL",
       "DESIGNER_CONNECTOR_DEFAULT_PROPS",
       "DESIGNER_CONTENT_DEFAULT_PROPS",
       "DESIGNER_DEFAULT_PROPS",
@@ -4696,6 +5445,8 @@
       "DIALOG_HEADER_TEXT_DEFAULT_PROPS",
       "DISCLOSURE_DEFAULT_PROPS",
       "DISMISS_DEFAULT_PROPS",
+      "DISMISS_INTL",
+      "DITHER_DEFAULT_PROPS",
       "DIVIDER_DEFAULT_PROPS",
       "DOCK_PANEL_DEFAULT_PROPS",
       "DOT_DEFAULT_PROPS",
@@ -4716,9 +5467,15 @@
       "DROP_ZONE_DEFAULT_PROPS",
       "DURATION_BOX_DEFAULT_PROPS",
       "DURATION_BOX_INTL",
+      "DYNAMIC_FORM_DEFAULT_PROPS",
+      "DYNAMIC_FORM_INTL",
+      "DataBoxComponent",
+      "DataCompoundComponent",
       "DataListComponent",
       "DataTableColumnEditorToggleDirective",
       "DataTableComponent",
+      "DataTableLoadingDirective",
+      "DataTablePreferencesDirective",
       "DataTreeComponent",
       "DateBoxComponent",
       "DateTimeBoxComponent",
@@ -4737,6 +5494,7 @@
       "DialogHeaderTextComponent",
       "DisclosureComponent",
       "DismissComponent",
+      "DitherComponent",
       "DividerComponent",
       "DockDirective",
       "DockPanelComponent",
@@ -4757,6 +5515,7 @@
       "DropdownComponent",
       "DropdownPanelComponent",
       "DurationBoxComponent",
+      "DynamicFormComponent",
       "ELEVATION_DEFAULT_PROPS",
       "EMOJI_DEFAULT_PROPS",
       "EMPTY_STATE_DEFAULT_PROPS",
@@ -4789,9 +5548,12 @@
       "ExpanderGroupComponent",
       "ExpanderHeaderComponent",
       "ExpanderSubHeaderComponent",
+      "FILES_DEFAULT_PROPS",
       "FILE_BOX_DEFAULT_PROPS",
       "FILE_BOX_INTL",
+      "FILE_DEFAULT_PROPS",
       "FILE_PICKER_DEFAULT_PROPS",
+      "FILE_SOURCE_DEFAULT_PROPS",
       "FILE_UPLOAD_DEFAULT_PROPS",
       "FILE_UPLOAD_INTL",
       "FILE_UPLOAD_ITEM_DEFAULT_PROPS",
@@ -4799,6 +5561,7 @@
       "FLIP_DEFAULT_PROPS",
       "FLOATING_ACTION_BUTTON_DEFAULT_PROPS",
       "FLOATING_ACTION_BUTTON_GROUP_DEFAULT_PROPS",
+      "FLOATING_ACTION_BUTTON_GROUP_INTL",
       "FLOATING_DEFAULT_PROPS",
       "FLOATING_TRIGGER_DEFAULT_PROPS",
       "FLOW_BOARD_COLUMN_COMPOSER_DEFAULT_PROPS",
@@ -4822,9 +5585,12 @@
       "FORM_DEFAULT_PROPS",
       "FORM_FIELD_DEFAULT_PROPS",
       "FileBoxComponent",
+      "FileComponent",
       "FilePickerComponent",
+      "FileSourceComponent",
       "FileUploadComponent",
       "FileUploadItemComponent",
+      "FilesComponent",
       "FlexDirective",
       "FlipComponent",
       "FlipToDirective",
@@ -4851,6 +5617,7 @@
       "FormFieldStateDirective",
       "GHOST_DEFAULT_PROPS",
       "GLOBE_DEFAULT_PROPS",
+      "GLOBE_INTL",
       "GRID_DEFAULT_PROPS",
       "GRID_ITEM_DEFAULT_PROPS",
       "GhostComponent",
@@ -4864,11 +5631,20 @@
       "HeaderCellDefDirective",
       "HelmetComponent",
       "HintComponent",
+      "HoverRevealForDirective",
       "ICON_DEFAULT_PROPS",
       "ILLUSTRATION_DEFAULT_PROPS",
+      "IMAGE_CROPPER_DEFAULT_PROPS",
+      "IMAGE_CROPPER_INTL",
       "IMAGE_DEFAULT_PROPS",
+      "IMAGE_EDITOR_DEFAULT_PROPS",
+      "IMAGE_EDITOR_INTL",
+      "IMAGE_EDITOR_TOOLBOX_DEFAULT_PROPS",
+      "IMAGE_EDITOR_TOOLBOX_INTL",
       "INDICATOR_DEFAULT_PROPS",
       "INDICATOR_INTL",
+      "INFINITE_GRID_DEFAULT_PROPS",
+      "INFINITE_GRID_INTL",
       "IconComponent",
       "IconDirective",
       "IconNameDirective",
@@ -4876,7 +5652,12 @@
       "IconRegistry",
       "IllustrationComponent",
       "ImageComponent",
+      "ImageCropperComponent",
+      "ImageEditorComponent",
+      "ImageEditorToolboxComponent",
       "IndicatorComponent",
+      "InfiniteGridComponent",
+      "InfiniteScrollDirective",
       "ItemCellDefDirective",
       "ItemDefDirective",
       "JUMBOTRON_DEFAULT_PROPS",
@@ -4906,8 +5687,10 @@
       "ListingComponent",
       "ListingItemComponent",
       "ListingItemMarkerComponent",
+      "LocalPreferenceStorage",
       "LocaleDirective",
       "MARQUEE_DEFAULT_PROPS",
+      "MARQUEE_INTL",
       "MASONRY_DEFAULT_PROPS",
       "MENTION_DEFAULT_PROPS",
       "MENTION_TEXT_DEFAULT_PROPS",
@@ -4918,11 +5701,14 @@
       "MESSAGE_BOX_INTL",
       "MESSAGE_CONTENT_DEFAULT_PROPS",
       "MESSAGE_DEFAULT_PROPS",
+      "MESSAGE_INTL",
       "METER_BAR_DEFAULT_PROPS",
       "METER_RING_DEFAULT_PROPS",
       "MINIMAP_DEFAULT_PROPS",
+      "MINIMAP_INTL",
       "MarqueeComponent",
       "MasonryComponent",
+      "MediaElementDirective",
       "MentionComponent",
       "MentionTextComponent",
       "MenuComponent",
@@ -4947,6 +5733,7 @@
       "NumberCounterComponent",
       "NumberTickerComponent",
       "ORBIT_DEFAULT_PROPS",
+      "ORBIT_INTL",
       "OrbitComponent",
       "PAGE_CONTENT_DEFAULT_PROPS",
       "PAGE_DEFAULT_PROPS",
@@ -4956,6 +5743,8 @@
       "PAGE_PRE_HEADER_DEFAULT_PROPS",
       "PAGINATOR_DEFAULT_PROPS",
       "PAGINATOR_INTL",
+      "PANE_SWITCH_DEFAULT_PROPS",
+      "PANE_SWITCH_INTL",
       "PARALLAX_DEFAULT_PROPS",
       "PARTICLES_DEFAULT_PROPS",
       "PASSWORD_BOX_DEFAULT_PROPS",
@@ -4963,21 +5752,29 @@
       "PASSWORD_STRENGTH_METER_DEFAULT_PROPS",
       "PASSWORD_STRENGTH_METER_INTL",
       "PASSWORD_STRENGTH_RULE_DEFAULT_PROPS",
+      "PASSWORD_STRENGTH_RULE_INTL",
       "PATTERN_DEFAULT_PROPS",
       "PERSONA_DEFAULT_PROPS",
+      "PERSONA_INTL",
       "PERSPECTIVE_DEFAULT_PROPS",
       "PIN_BOX_DEFAULT_PROPS",
+      "PIN_BOX_INTL",
       "PIP_DEFAULT_PROPS",
+      "PIXEL_TRANSITION_DEFAULT_PROPS",
       "PLACEHOLDER_DEFAULT_PROPS",
       "POPUP_DEFAULT_PROPS",
       "PORTAL_DEFAULT_PROPS",
       "PORTAL_HOST_DEFAULT_PROPS",
       "PORTAL_PROJECTION_DEFAULT_PROPS",
+      "PREFERENCE_STORAGE",
       "PRESS_BUTTON_DEFAULT_PROPS",
+      "PRESS_BUTTON_INTL",
+      "PRIZE_WHEEL_DEFAULT_PROPS",
       "PROGRESS_BAR_DEFAULT_PROPS",
       "PROGRESS_RING_DEFAULT_PROPS",
       "PROMPT_BOX",
       "PROMPT_BOX_ATTACHMENT_LIST_DEFAULT_PROPS",
+      "PROMPT_BOX_ATTACHMENT_LIST_INTL",
       "PROMPT_BOX_ATTACHMENT_TOOL_DEFAULT_PROPS",
       "PROMPT_BOX_ATTACHMENT_TOOL_INTL",
       "PROMPT_BOX_DEFAULT_PROPS",
@@ -4994,6 +5791,7 @@
       "PagePreContentComponent",
       "PagePreHeaderComponent",
       "PaginatorComponent",
+      "PaneSwitchComponent",
       "ParallaxComponent",
       "ParticlesComponent",
       "PasswordBoxComponent",
@@ -5005,12 +5803,14 @@
       "PerspectiveDirective",
       "PinBoxComponent",
       "PipComponent",
+      "PixelTransitionComponent",
       "PlaceholderComponent",
       "PopupComponent",
       "PortalComponent",
       "PortalHostComponent",
       "PortalProjectionComponent",
       "PressButtonComponent",
+      "PrizeWheelComponent",
       "ProgressBarComponent",
       "ProgressRingComponent",
       "PromptBoxAttachmentListComponent",
@@ -5027,13 +5827,18 @@
       "RADIO_DEFAULT_PROPS",
       "RADIO_GROUP_DEFAULT_PROPS",
       "RATING_DEFAULT_PROPS",
+      "RATING_INTL",
       "REACTION_CHAT_TOOL_DEFAULT_PROPS",
+      "REACTION_CHAT_TOOL_INTL",
       "REGION_DEFAULT_PROPS",
       "REGION_VIEW_DEFAULT_PROPS",
       "REPEAT_BUTTON_DEFAULT_PROPS",
       "RESIZE_ADORNER_DEFAULT_PROPS",
+      "RESIZE_ADORNER_INTL",
       "RESIZE_DEFAULT_PROPS",
+      "RESIZE_INTL",
       "RESIZE_THUMB_DEFAULT_PROPS",
+      "RESIZE_THUMB_INTL",
       "REVEAL_DEFAULT_PROPS",
       "RIBBON_DEFAULT_PROPS",
       "RIPPLE_DEFAULT_PROPS",
@@ -5056,6 +5861,7 @@
       "SCALE_DEFAULT_PROPS",
       "SCHEDULER_AGENDA_DATE_HEADER_DEFAULT_PROPS",
       "SCHEDULER_BLOCK_DEFAULT_PROPS",
+      "SCHEDULER_CATEGORY_DEFAULT_PROPS",
       "SCHEDULER_CELL_CONTENT_DEFAULT_PROPS",
       "SCHEDULER_DAY_HEADER_DEFAULT_PROPS",
       "SCHEDULER_DEFAULT_PROPS",
@@ -5063,21 +5869,29 @@
       "SCHEDULER_EVENT_DEFAULT_PROPS",
       "SCHEDULER_HEADER_DEFAULT_PROPS",
       "SCHEDULER_INTL",
+      "SCHEDULER_LEGEND_DEFAULT_PROPS",
+      "SCHEDULER_MORE_CONTENT_DEFAULT_PROPS",
+      "SCHEDULER_QUICK_INFO_DEFAULT_PROPS",
       "SCHEDULER_RESOURCE_AREA_HEADER_DEFAULT_PROPS",
       "SCHEDULER_RESOURCE_COLUMN_HEADER_DEFAULT_PROPS",
       "SCHEDULER_RESOURCE_DEFAULT_PROPS",
       "SCHEDULER_RESOURCE_GROUP_DEFAULT_PROPS",
       "SCHEDULER_RESOURCE_ROW_DEFAULT_PROPS",
       "SCHEDULER_SELECTION_TOOLBAR_DEFAULT_PROPS",
+      "SCHEDULER_SLOT_DEFAULT_PROPS",
       "SCHEDULER_TIMELINE_HEADER_DEFAULT_PROPS",
       "SCHEDULER_TIME_LABEL_DEFAULT_PROPS",
       "SCHEDULER_VIEW_DEFAULT_PROPS",
       "SCHEDULER_VIEW_OPTION_DEFAULT_PROPS",
       "SCHEDULER_WORKING_HOURS_DEFAULT_PROPS",
       "SCROLL_DEFAULT_PROPS",
+      "SCROLL_INTL",
       "SCRUB_SLIDER_DEFAULT_PROPS",
       "SEARCH_BOX_DEFAULT_PROPS",
       "SEARCH_BOX_INTL",
+      "SECTION_CONTENT_DEFAULT_PROPS",
+      "SECTION_DEFAULT_PROPS",
+      "SECTION_HEADER_DEFAULT_PROPS",
       "SEGMENT_BAR_DEFAULT_PROPS",
       "SEGMENT_BAR_ITEM_DEFAULT_PROPS",
       "SEGMENT_DEFAULT_PROPS",
@@ -5097,10 +5911,13 @@
       "SHEET_HEADER_DEFAULT_PROPS",
       "SHEET_HEADER_SUB_TEXT_DEFAULT_PROPS",
       "SHEET_HEADER_TEXT_DEFAULT_PROPS",
+      "SHEET_INTL",
       "SKELETON_DEFAULT_PROPS",
       "SLIDER2THUMB_DEFAULT_PROPS",
       "SLIDER2_DEFAULT_PROPS",
       "SLIDER_DEFAULT_PROPS",
+      "SLIDE_BUTTON_DEFAULT_PROPS",
+      "SLIDE_BUTTON_INTL",
       "SPACER_DEFAULT_PROPS",
       "SPLIT_BUTTON_DEFAULT_PROPS",
       "SPLIT_BUTTON_INTL",
@@ -5108,29 +5925,45 @@
       "SPLIT_INTL",
       "STACK_DEFAULT_PROPS",
       "STEPPER_DEFAULT_PROPS",
+      "STEPPER_INTL",
       "STEPPER_ITEM_DEFAULT_PROPS",
       "STICKY_DEFAULT_PROPS",
+      "STORIES_DEFAULT_PROPS",
+      "STORIES_GROUP_DEFAULT_PROPS",
+      "STORIES_INTL",
+      "STORIES_ITEM_DEFAULT_PROPS",
+      "STORIES_ITEM_INTL",
+      "STORIES_TRAY_DEFAULT_PROPS",
+      "STORIES_TRAY_INTL",
+      "STORIES_TRAY_ITEM_DEFAULT_PROPS",
+      "STORIES_TRAY_ITEM_INTL",
       "SUCCESS_STATE_DEFAULT_PROPS",
       "SUGGESTION_MENU_DEFAULT_PROPS",
       "SUGGESTION_MENU_INTL",
       "SUMMARY_DEFAULT_PROPS",
+      "SWAP_DEFAULT_PROPS",
       "SWIPE_DEFAULT_PROPS",
       "ScaleComponent",
       "ScaleDirective",
       "SchedulerAgendaDateHeaderComponent",
       "SchedulerBlockComponent",
+      "SchedulerCategoryComponent",
       "SchedulerCellContentComponent",
       "SchedulerComponent",
       "SchedulerDayHeaderComponent",
       "SchedulerEventComponent",
       "SchedulerEventContentComponent",
       "SchedulerHeaderComponent",
+      "SchedulerLegendComponent",
+      "SchedulerMoreContentComponent",
+      "SchedulerQuickInfoComponent",
       "SchedulerResourceAreaHeaderComponent",
       "SchedulerResourceColumnHeaderComponent",
       "SchedulerResourceComponent",
       "SchedulerResourceGroupComponent",
       "SchedulerResourceRowComponent",
       "SchedulerSelectionToolbarComponent",
+      "SchedulerSlotComponent",
       "SchedulerTimeLabelComponent",
       "SchedulerTimelineHeaderComponent",
       "SchedulerViewComponent",
@@ -5139,6 +5972,9 @@
       "ScrollComponent",
       "ScrubSliderComponent",
       "SearchBoxComponent",
+      "SectionComponent",
+      "SectionContentComponent",
+      "SectionHeaderComponent",
       "SegmentBarComponent",
       "SegmentBarItemComponent",
       "SegmentComponent",
@@ -5151,15 +5987,18 @@
       "SelectItemComponent",
       "SelectItemGroupComponent",
       "SelectItemVisualComponent",
+      "SheetAutoOpenDirective",
       "SheetComponent",
       "SheetContentComponent",
       "SheetFooterComponent",
       "SheetHeaderComponent",
       "SheetHeaderSubTextComponent",
       "SheetHeaderTextComponent",
+      "ShortcutDirective",
       "SignalFormValidator",
       "SignalValidationBuilder",
       "SkeletonComponent",
+      "SlideButtonComponent",
       "Slider2Component",
       "Slider2ThumbComponent",
       "SliderComponent",
@@ -5173,9 +6012,15 @@
       "StepperNextDirective",
       "StepperPrevDirective",
       "StickyComponent",
+      "StoriesComponent",
+      "StoriesGroupComponent",
+      "StoriesItemComponent",
+      "StoriesTrayComponent",
+      "StoriesTrayItemComponent",
       "SuccessStateComponent",
       "SuggestionMenuComponent",
       "SummaryComponent",
+      "SwapComponent",
       "SwipeComponent",
       "TABLE_BODY_CELL_DEFAULT_PROPS",
       "TABLE_BODY_DEFAULT_PROPS",
@@ -5200,9 +6045,12 @@
       "TAB_STRIP_GROUP_ITEM_DEFAULT_PROPS",
       "TAB_STRIP_GROUP_ITEM_INTL",
       "TAB_STRIP_ITEM_DEFAULT_PROPS",
+      "TAG_PILE_DEFAULT_PROPS",
       "TEXT_BOX_DEFAULT_PROPS",
       "TEXT_BOX_INTL",
       "TEXT_DEFAULT_PROPS",
+      "TEXT_DIFF_DEFAULT_PROPS",
+      "TEXT_DIFF_INTL",
       "TEXT_EFFECT_DEFAULT_PROPS",
       "TEXT_FORMATTER_DEFAULT_PROPS",
       "TEXT_FORMAT_DEFAULT_PROPS",
@@ -5212,6 +6060,7 @@
       "TICK_BAR_DEFAULT_PROPS",
       "TILE_DEFAULT_PROPS",
       "TILE_LIST_DEFAULT_PROPS",
+      "TILE_LIST_INTL",
       "TILE_LIST_ITEM_DEFAULT_PROPS",
       "TILE_MANAGER_DEFAULT_PROPS",
       "TILE_MANAGER_INTL",
@@ -5227,10 +6076,13 @@
       "TIME_BOX_INTL",
       "TOAST_ACTIONS_DEFAULT_PROPS",
       "TOAST_DEFAULT_PROPS",
+      "TOAST_STACK_DEFAULT_PROPS",
+      "TOAST_STACK_INTL",
       "TOGGLE_BUTTON_DEFAULT_PROPS",
       "TOGGLE_BUTTON_GROUP_DEFAULT_PROPS",
       "TOGGLE_SWITCH_DEFAULT_PROPS",
       "TOGGLE_TIP_DEFAULT_PROPS",
+      "TOGGLE_TIP_INTL",
       "TOOLBAR_DEFAULT_PROPS",
       "TOOLTIP_DEFAULT_PROPS",
       "TOUR_ANCHOR_DEFAULT_PROPS",
@@ -5238,6 +6090,8 @@
       "TOUR_INTL",
       "TOUR_NAV_DEFAULT_PROPS",
       "TOUR_STEP_DEFAULT_PROPS",
+      "TRANSLATION_BOX_DEFAULT_PROPS",
+      "TRANSLATION_BOX_INTL",
       "TREE_DEFAULT_PROPS",
       "TREE_INTL",
       "TREE_ITEM_DEFAULT_PROPS",
@@ -5261,8 +6115,10 @@
       "TableHeaderCellComponent",
       "TableHeaderComponent",
       "TableHeaderRowComponent",
+      "TagPileComponent",
       "TextBoxComponent",
       "TextComponent",
+      "TextDiffComponent",
       "TextEffectComponent",
       "TextFormatComponent",
       "TextFormatterDirective",
@@ -5284,6 +6140,7 @@
       "TimelineSeparatorComponent",
       "ToastActionsComponent",
       "ToastComponent",
+      "ToastStackComponent",
       "ToggleButtonComponent",
       "ToggleButtonGroupComponent",
       "ToggleSwitchComponent",
@@ -5295,13 +6152,16 @@
       "TourComponent",
       "TourNavComponent",
       "TourStepComponent",
+      "TranslationBoxComponent",
       "TreeComponent",
       "TreeItemComponent",
+      "TypewriterDirective",
       "TypographyDirective",
       "UP_DOWN_SPINNER_DEFAULT_PROPS",
       "UP_DOWN_SPINNER_INTL",
       "UpDownSpinnerComponent",
       "VIDEO_DEFAULT_PROPS",
+      "VIDEO_INTL",
       "VIRTUALIZE_DEFAULT_PROPS",
       "VOICE_RECORDER_CHAT_TOOL_DEFAULT_PROPS",
       "VOICE_RECORDER_CHAT_TOOL_INTL",
@@ -5312,6 +6172,7 @@
       "WALLET_CARD_DEFAULT_PROPS",
       "WHEEL_PICKER_DEFAULT_PROPS",
       "WIZARD_DEFAULT_PROPS",
+      "WIZARD_INTL",
       "WIZARD_STEP_DEFAULT_PROPS",
       "WRAP_DEFAULT_PROPS",
       "WalletCardComponent",
@@ -5329,13 +6190,22 @@
       "AbsoluteItemComponent"
     ],
     "@pixel-brewery/mosaik-elements-angular/components/actionbar": [
+      "ACTIONBAR_BUTTON_DEFAULT_PROPS",
       "ACTIONBAR_DEFAULT_PROPS",
+      "ACTIONBAR_FLYOUT_DEFAULT_PROPS",
       "ACTIONBAR_GROUP_DEFAULT_PROPS",
+      "ACTIONBAR_INTL",
       "ACTIONBAR_ITEM_DEFAULT_PROPS",
+      "ACTIONBAR_OPTION_GRID_DEFAULT_PROPS",
+      "ACTIONBAR_OPTION_GRID_ITEM_DEFAULT_PROPS",
       "ACTIONBAR_SEPARATOR_DEFAULT_PROPS",
+      "ActionbarButtonComponent",
       "ActionbarComponent",
+      "ActionbarFlyoutComponent",
       "ActionbarGroupComponent",
       "ActionbarItemComponent",
+      "ActionbarOptionGridComponent",
+      "ActionbarOptionGridItemComponent",
       "ActionbarSeparatorComponent"
     ],
     "@pixel-brewery/mosaik-elements-angular/components/anchor": [
@@ -5344,7 +6214,12 @@
     ],
     "@pixel-brewery/mosaik-elements-angular/components/audio": [
       "AUDIO_DEFAULT_PROPS",
+      "AUDIO_INTL",
       "AudioComponent"
+    ],
+    "@pixel-brewery/mosaik-elements-angular/components/audio-visualizer": [
+      "AUDIO_VISUALIZER_DEFAULT_PROPS",
+      "AudioVisualizerComponent"
     ],
     "@pixel-brewery/mosaik-elements-angular/components/auto-complete-box": [
       "AUTO_COMPLETE_BOX_DEFAULT_PROPS",
@@ -5354,8 +6229,14 @@
     "@pixel-brewery/mosaik-elements-angular/components/avatar": [
       "AVATAR_DEFAULT_PROPS",
       "AVATAR_GROUP_DEFAULT_PROPS",
+      "AVATAR_GROUP_INTL",
       "AvatarComponent",
       "AvatarGroupComponent"
+    ],
+    "@pixel-brewery/mosaik-elements-angular/components/back-top": [
+      "BACK_TOP_DEFAULT_PROPS",
+      "BACK_TOP_INTL",
+      "BackTopComponent"
     ],
     "@pixel-brewery/mosaik-elements-angular/components/backdrop": [
       "BACKDROP_DEFAULT_PROPS",
@@ -5378,6 +6259,10 @@
       "BANNER_GROUP_INTL",
       "BannerGroupComponent"
     ],
+    "@pixel-brewery/mosaik-elements-angular/components/barcode": [
+      "BARCODE_DEFAULT_PROPS",
+      "BarcodeComponent"
+    ],
     "@pixel-brewery/mosaik-elements-angular/components/beam": [
       "BEAM_DEFAULT_PROPS",
       "BeamComponent"
@@ -5388,6 +6273,7 @@
     ],
     "@pixel-brewery/mosaik-elements-angular/components/breadcrumb": [
       "BREADCRUMB_DEFAULT_PROPS",
+      "BREADCRUMB_INTL",
       "BREADCRUMB_ITEM_DEFAULT_PROPS",
       "BreadcrumbComponent",
       "BreadcrumbItemComponent"
@@ -5424,6 +6310,11 @@
     "@pixel-brewery/mosaik-elements-angular/components/camera": [
       "CAMERA_DEFAULT_PROPS",
       "CameraComponent"
+    ],
+    "@pixel-brewery/mosaik-elements-angular/components/captcha": [
+      "CAPTCHA_DEFAULT_PROPS",
+      "CAPTCHA_INTL",
+      "CaptchaComponent"
     ],
     "@pixel-brewery/mosaik-elements-angular/components/card": [
       "CARD_ACTIONS_DEFAULT_PROPS",
@@ -5504,34 +6395,80 @@
       "ATTACHMENT_CHAT_TOOL_DEFAULT_PROPS",
       "ATTACHMENT_CHAT_TOOL_INTL",
       "AttachmentChatToolComponent",
+      "CHAT_CODE_BLOCK_DEFAULT_PROPS",
+      "CHAT_CODE_BLOCK_INTL",
       "CHAT_DEFAULT_PROPS",
       "CHAT_HEADER_DEFAULT_PROPS",
       "CHAT_INTL",
       "CHAT_MARKER_DEFAULT_PROPS",
+      "CHAT_MESSAGE_ACTION_DEFAULT_PROPS",
+      "CHAT_MESSAGE_ACTION_INTL",
+      "CHAT_MESSAGE_APPROVAL_DEFAULT_PROPS",
+      "CHAT_MESSAGE_APPROVAL_INTL",
       "CHAT_MESSAGE_AVATAR_DEFAULT_PROPS",
+      "CHAT_MESSAGE_BRANCH_DEFAULT_PROPS",
+      "CHAT_MESSAGE_BRANCH_INTL",
       "CHAT_MESSAGE_DEFAULT_PROPS",
       "CHAT_MESSAGE_DIVIDER_DEFAULT_PROPS",
+      "CHAT_MESSAGE_FEEDBACK_DEFAULT_PROPS",
+      "CHAT_MESSAGE_FEEDBACK_INTL",
+      "CHAT_MESSAGE_MARKDOWN_DEFAULT_PROPS",
       "CHAT_MESSAGE_REACTION_DEFAULT_PROPS",
+      "CHAT_MESSAGE_REACTION_INTL",
+      "CHAT_MESSAGE_REASONING_DEFAULT_PROPS",
+      "CHAT_MESSAGE_REASONING_INTL",
+      "CHAT_MESSAGE_SOURCES_DEFAULT_PROPS",
+      "CHAT_MESSAGE_SOURCES_INTL",
+      "CHAT_MESSAGE_SOURCE_DEFAULT_PROPS",
+      "CHAT_MESSAGE_SOURCE_INTL",
+      "CHAT_MESSAGE_STEPS_DEFAULT_PROPS",
+      "CHAT_MESSAGE_STEPS_INTL",
+      "CHAT_MESSAGE_STEP_DEFAULT_PROPS",
+      "CHAT_MESSAGE_STEP_INTL",
       "CHAT_PROMPT_BOX_ATTACHMENT_LIST_DEFAULT_PROPS",
+      "CHAT_PROMPT_BOX_ATTACHMENT_LIST_INTL",
       "CHAT_PROMPT_BOX_DEFAULT_PROPS",
       "CHAT_PROMPT_BOX_INTL",
       "CHAT_PROMPT_BOX_QUEUE_DEFAULT_PROPS",
       "CHAT_PROMPT_BOX_QUEUE_INTL",
+      "CHAT_QUESTIONS_DEFAULT_PROPS",
+      "CHAT_QUESTIONS_INTL",
+      "CHAT_QUESTION_DEFAULT_PROPS",
+      "CHAT_QUESTION_INTL",
+      "CHAT_QUESTION_OPTION_DEFAULT_PROPS",
+      "CHAT_QUESTION_OPTION_INTL",
+      "CHAT_SUGGESTION_DEFAULT_PROPS",
+      "ChatCodeBlockComponent",
       "ChatComponent",
       "ChatHeaderComponent",
       "ChatMarkerComponent",
+      "ChatMessageActionComponent",
+      "ChatMessageApprovalComponent",
       "ChatMessageAvatarComponent",
+      "ChatMessageBranchComponent",
       "ChatMessageComponent",
       "ChatMessageDividerComponent",
+      "ChatMessageFeedbackComponent",
+      "ChatMessageMarkdownComponent",
       "ChatMessageReactionComponent",
+      "ChatMessageReasoningComponent",
+      "ChatMessageSourceComponent",
+      "ChatMessageSourcesComponent",
+      "ChatMessageStepComponent",
+      "ChatMessageStepsComponent",
       "ChatPromptBoxAttachmentListComponent",
       "ChatPromptBoxComponent",
       "ChatPromptBoxQueueComponent",
+      "ChatQuestionComponent",
+      "ChatQuestionOptionComponent",
+      "ChatQuestionsComponent",
+      "ChatSuggestionComponent",
       "MENTION_DEFAULT_PROPS",
       "MENTION_TEXT_DEFAULT_PROPS",
       "MentionComponent",
       "MentionTextComponent",
       "REACTION_CHAT_TOOL_DEFAULT_PROPS",
+      "REACTION_CHAT_TOOL_INTL",
       "ReactionChatToolComponent",
       "VOICE_RECORDER_CHAT_TOOL_DEFAULT_PROPS",
       "VOICE_RECORDER_CHAT_TOOL_INTL",
@@ -5550,6 +6487,7 @@
     "@pixel-brewery/mosaik-elements-angular/components/chip": [
       "CHIP_DEFAULT_PROPS",
       "CHIP_GROUP_DEFAULT_PROPS",
+      "CHIP_INTL",
       "ChipComponent",
       "ChipGroupComponent"
     ],
@@ -5581,6 +6519,7 @@
     ],
     "@pixel-brewery/mosaik-elements-angular/components/color-area": [
       "COLOR_AREA_DEFAULT_PROPS",
+      "COLOR_AREA_INTL",
       "ColorAreaComponent"
     ],
     "@pixel-brewery/mosaik-elements-angular/components/color-box": [
@@ -5621,6 +6560,7 @@
     ],
     "@pixel-brewery/mosaik-elements-angular/components/color-slider": [
       "COLOR_SLIDER_DEFAULT_PROPS",
+      "COLOR_SLIDER_INTL",
       "ColorSliderComponent"
     ],
     "@pixel-brewery/mosaik-elements-angular/components/color-swatch": [
@@ -5648,18 +6588,52 @@
       "COMMENT_DEFAULT_PROPS",
       "CommentComponent"
     ],
+    "@pixel-brewery/mosaik-elements-angular/components/compound": [
+      "COMPOUND_DEFAULT_PROPS",
+      "COMPOUND_INTL",
+      "COMPOUND_ITEM_DEFAULT_PROPS",
+      "CompoundComponent",
+      "CompoundItemComponent"
+    ],
     "@pixel-brewery/mosaik-elements-angular/components/compound-button": [
       "COMPOUND_BUTTON_DEFAULT_PROPS",
       "CompoundButtonComponent"
+    ],
+    "@pixel-brewery/mosaik-elements-angular/components/condition-group": [
+      "CONDITION_GROUP_DEFAULT_PROPS",
+      "CONDITION_GROUP_INTL",
+      "ConditionGroupComponent"
+    ],
+    "@pixel-brewery/mosaik-elements-angular/components/context-menu": [
+      "CONTEXT_MENU_DEFAULT_PROPS",
+      "ContextMenuComponent"
+    ],
+    "@pixel-brewery/mosaik-elements-angular/components/contour": [
+      "CONTOUR_DEFAULT_PROPS",
+      "ContourComponent"
     ],
     "@pixel-brewery/mosaik-elements-angular/components/cookie-consent": [
       "COOKIES_CONSENT_DEFAULT_PROPS",
       "COOKIES_CONSENT_INTL",
       "CookiesConsentComponent"
     ],
+    "@pixel-brewery/mosaik-elements-angular/components/cursor": [
+      "CURSOR_DEFAULT_PROPS",
+      "CursorComponent"
+    ],
     "@pixel-brewery/mosaik-elements-angular/components/cursor-effect": [
       "CURSOR_EFFECT_DEFAULT_PROPS",
       "CursorEffectComponent"
+    ],
+    "@pixel-brewery/mosaik-elements-angular/components/data-box": [
+      "DATA_BOX_DEFAULT_PROPS",
+      "DATA_BOX_INTL",
+      "DataBoxComponent"
+    ],
+    "@pixel-brewery/mosaik-elements-angular/components/data-compound": [
+      "DATA_COMPOUND_DEFAULT_PROPS",
+      "DATA_COMPOUND_INTL",
+      "DataCompoundComponent"
     ],
     "@pixel-brewery/mosaik-elements-angular/components/data-list": [
       "DATA_LIST_DEFAULT_PROPS",
@@ -5688,6 +6662,7 @@
     ],
     "@pixel-brewery/mosaik-elements-angular/components/designer": [
       "DESIGNER_CANVAS_DEFAULT_PROPS",
+      "DESIGNER_CANVAS_INTL",
       "DESIGNER_CONNECTOR_DEFAULT_PROPS",
       "DESIGNER_CONTENT_DEFAULT_PROPS",
       "DESIGNER_DEFAULT_PROPS",
@@ -5720,7 +6695,12 @@
     ],
     "@pixel-brewery/mosaik-elements-angular/components/dismiss": [
       "DISMISS_DEFAULT_PROPS",
+      "DISMISS_INTL",
       "DismissComponent"
+    ],
+    "@pixel-brewery/mosaik-elements-angular/components/dither": [
+      "DITHER_DEFAULT_PROPS",
+      "DitherComponent"
     ],
     "@pixel-brewery/mosaik-elements-angular/components/divider": [
       "DIVIDER_DEFAULT_PROPS",
@@ -5836,6 +6816,14 @@
       "FileUploadComponent",
       "FileUploadItemComponent"
     ],
+    "@pixel-brewery/mosaik-elements-angular/components/files": [
+      "FILES_DEFAULT_PROPS",
+      "FILE_DEFAULT_PROPS",
+      "FILE_SOURCE_DEFAULT_PROPS",
+      "FileComponent",
+      "FileSourceComponent",
+      "FilesComponent"
+    ],
     "@pixel-brewery/mosaik-elements-angular/components/flip": [
       "FLIP_DEFAULT_PROPS",
       "FlipComponent"
@@ -5849,6 +6837,7 @@
     "@pixel-brewery/mosaik-elements-angular/components/floating-action-button": [
       "FLOATING_ACTION_BUTTON_DEFAULT_PROPS",
       "FLOATING_ACTION_BUTTON_GROUP_DEFAULT_PROPS",
+      "FLOATING_ACTION_BUTTON_GROUP_INTL",
       "FloatingActionButtonComponent",
       "FloatingActionButtonGroupComponent"
     ],
@@ -5905,6 +6894,9 @@
       "FooterItemGroupComponent"
     ],
     "@pixel-brewery/mosaik-elements-angular/components/forms": [
+      "DYNAMIC_FORM_DEFAULT_PROPS",
+      "DYNAMIC_FORM_INTL",
+      "DynamicFormComponent",
       "FORM_DEFAULT_PROPS",
       "FORM_FIELD_DEFAULT_PROPS",
       "FormComponent",
@@ -5950,6 +6942,7 @@
     ],
     "@pixel-brewery/mosaik-elements-angular/components/globe": [
       "GLOBE_DEFAULT_PROPS",
+      "GLOBE_INTL",
       "GlobeComponent"
     ],
     "@pixel-brewery/mosaik-elements-angular/components/grid": [
@@ -5982,10 +6975,28 @@
       "IMAGE_DEFAULT_PROPS",
       "ImageComponent"
     ],
+    "@pixel-brewery/mosaik-elements-angular/components/image-cropper": [
+      "IMAGE_CROPPER_DEFAULT_PROPS",
+      "IMAGE_CROPPER_INTL",
+      "ImageCropperComponent"
+    ],
+    "@pixel-brewery/mosaik-elements-angular/components/image-editor": [
+      "IMAGE_EDITOR_DEFAULT_PROPS",
+      "IMAGE_EDITOR_INTL",
+      "IMAGE_EDITOR_TOOLBOX_DEFAULT_PROPS",
+      "IMAGE_EDITOR_TOOLBOX_INTL",
+      "ImageEditorComponent",
+      "ImageEditorToolboxComponent"
+    ],
     "@pixel-brewery/mosaik-elements-angular/components/indicator": [
       "INDICATOR_DEFAULT_PROPS",
       "INDICATOR_INTL",
       "IndicatorComponent"
+    ],
+    "@pixel-brewery/mosaik-elements-angular/components/infinite-grid": [
+      "INFINITE_GRID_DEFAULT_PROPS",
+      "INFINITE_GRID_INTL",
+      "InfiniteGridComponent"
     ],
     "@pixel-brewery/mosaik-elements-angular/components/jumbotron": [
       "JUMBOTRON_DEFAULT_PROPS",
@@ -6033,6 +7044,7 @@
     ],
     "@pixel-brewery/mosaik-elements-angular/components/marquee": [
       "MARQUEE_DEFAULT_PROPS",
+      "MARQUEE_INTL",
       "MarqueeComponent"
     ],
     "@pixel-brewery/mosaik-elements-angular/components/masonry": [
@@ -6050,6 +7062,7 @@
     "@pixel-brewery/mosaik-elements-angular/components/message": [
       "MESSAGE_CONTENT_DEFAULT_PROPS",
       "MESSAGE_DEFAULT_PROPS",
+      "MESSAGE_INTL",
       "MessageComponent",
       "MessageContentComponent"
     ],
@@ -6068,6 +7081,7 @@
     ],
     "@pixel-brewery/mosaik-elements-angular/components/minimap": [
       "MINIMAP_DEFAULT_PROPS",
+      "MINIMAP_INTL",
       "MinimapComponent"
     ],
     "@pixel-brewery/mosaik-elements-angular/components/number": [
@@ -6087,6 +7101,7 @@
     ],
     "@pixel-brewery/mosaik-elements-angular/components/orbit": [
       "ORBIT_DEFAULT_PROPS",
+      "ORBIT_INTL",
       "OrbitComponent"
     ],
     "@pixel-brewery/mosaik-elements-angular/components/page": [
@@ -6108,6 +7123,11 @@
       "PAGINATOR_INTL",
       "PaginatorComponent"
     ],
+    "@pixel-brewery/mosaik-elements-angular/components/pane-switch": [
+      "PANE_SWITCH_DEFAULT_PROPS",
+      "PANE_SWITCH_INTL",
+      "PaneSwitchComponent"
+    ],
     "@pixel-brewery/mosaik-elements-angular/components/parallax": [
       "PARALLAX_DEFAULT_PROPS",
       "ParallaxComponent"
@@ -6125,6 +7145,7 @@
       "PASSWORD_STRENGTH_METER_DEFAULT_PROPS",
       "PASSWORD_STRENGTH_METER_INTL",
       "PASSWORD_STRENGTH_RULE_DEFAULT_PROPS",
+      "PASSWORD_STRENGTH_RULE_INTL",
       "PasswordStrengthMeterComponent",
       "PasswordStrengthRuleComponent"
     ],
@@ -6138,6 +7159,7 @@
     ],
     "@pixel-brewery/mosaik-elements-angular/components/persona": [
       "PERSONA_DEFAULT_PROPS",
+      "PERSONA_INTL",
       "PersonaComponent"
     ],
     "@pixel-brewery/mosaik-elements-angular/components/perspective": [
@@ -6146,11 +7168,16 @@
     ],
     "@pixel-brewery/mosaik-elements-angular/components/pin-box": [
       "PIN_BOX_DEFAULT_PROPS",
+      "PIN_BOX_INTL",
       "PinBoxComponent"
     ],
     "@pixel-brewery/mosaik-elements-angular/components/pip": [
       "PIP_DEFAULT_PROPS",
       "PipComponent"
+    ],
+    "@pixel-brewery/mosaik-elements-angular/components/pixel-transition": [
+      "PIXEL_TRANSITION_DEFAULT_PROPS",
+      "PixelTransitionComponent"
     ],
     "@pixel-brewery/mosaik-elements-angular/components/placeholder": [
       "PLACEHOLDER_DEFAULT_PROPS",
@@ -6170,7 +7197,12 @@
     ],
     "@pixel-brewery/mosaik-elements-angular/components/press-button": [
       "PRESS_BUTTON_DEFAULT_PROPS",
+      "PRESS_BUTTON_INTL",
       "PressButtonComponent"
+    ],
+    "@pixel-brewery/mosaik-elements-angular/components/prize-wheel": [
+      "PRIZE_WHEEL_DEFAULT_PROPS",
+      "PrizeWheelComponent"
     ],
     "@pixel-brewery/mosaik-elements-angular/components/progress-bar": [
       "PROGRESS_BAR_DEFAULT_PROPS",
@@ -6182,6 +7214,7 @@
     ],
     "@pixel-brewery/mosaik-elements-angular/components/prompt-box": [
       "PROMPT_BOX_ATTACHMENT_LIST_DEFAULT_PROPS",
+      "PROMPT_BOX_ATTACHMENT_LIST_INTL",
       "PROMPT_BOX_ATTACHMENT_TOOL_DEFAULT_PROPS",
       "PROMPT_BOX_ATTACHMENT_TOOL_INTL",
       "PROMPT_BOX_DEFAULT_PROPS",
@@ -6212,6 +7245,7 @@
     ],
     "@pixel-brewery/mosaik-elements-angular/components/rating": [
       "RATING_DEFAULT_PROPS",
+      "RATING_INTL",
       "RatingComponent"
     ],
     "@pixel-brewery/mosaik-elements-angular/components/region": [
@@ -6226,14 +7260,17 @@
     ],
     "@pixel-brewery/mosaik-elements-angular/components/resize": [
       "RESIZE_DEFAULT_PROPS",
+      "RESIZE_INTL",
       "ResizeComponent"
     ],
     "@pixel-brewery/mosaik-elements-angular/components/resize-adorner": [
       "RESIZE_ADORNER_DEFAULT_PROPS",
+      "RESIZE_ADORNER_INTL",
       "ResizeAdornerComponent"
     ],
     "@pixel-brewery/mosaik-elements-angular/components/resize-thumb": [
       "RESIZE_THUMB_DEFAULT_PROPS",
+      "RESIZE_THUMB_INTL",
       "ResizeThumbComponent"
     ],
     "@pixel-brewery/mosaik-elements-angular/components/reveal": [
@@ -6263,6 +7300,7 @@
     "@pixel-brewery/mosaik-elements-angular/components/scheduler": [
       "SCHEDULER_AGENDA_DATE_HEADER_DEFAULT_PROPS",
       "SCHEDULER_BLOCK_DEFAULT_PROPS",
+      "SCHEDULER_CATEGORY_DEFAULT_PROPS",
       "SCHEDULER_CELL_CONTENT_DEFAULT_PROPS",
       "SCHEDULER_DAY_HEADER_DEFAULT_PROPS",
       "SCHEDULER_DEFAULT_PROPS",
@@ -6270,12 +7308,16 @@
       "SCHEDULER_EVENT_DEFAULT_PROPS",
       "SCHEDULER_HEADER_DEFAULT_PROPS",
       "SCHEDULER_INTL",
+      "SCHEDULER_LEGEND_DEFAULT_PROPS",
+      "SCHEDULER_MORE_CONTENT_DEFAULT_PROPS",
+      "SCHEDULER_QUICK_INFO_DEFAULT_PROPS",
       "SCHEDULER_RESOURCE_AREA_HEADER_DEFAULT_PROPS",
       "SCHEDULER_RESOURCE_COLUMN_HEADER_DEFAULT_PROPS",
       "SCHEDULER_RESOURCE_DEFAULT_PROPS",
       "SCHEDULER_RESOURCE_GROUP_DEFAULT_PROPS",
       "SCHEDULER_RESOURCE_ROW_DEFAULT_PROPS",
       "SCHEDULER_SELECTION_TOOLBAR_DEFAULT_PROPS",
+      "SCHEDULER_SLOT_DEFAULT_PROPS",
       "SCHEDULER_TIMELINE_HEADER_DEFAULT_PROPS",
       "SCHEDULER_TIME_LABEL_DEFAULT_PROPS",
       "SCHEDULER_VIEW_DEFAULT_PROPS",
@@ -6283,18 +7325,23 @@
       "SCHEDULER_WORKING_HOURS_DEFAULT_PROPS",
       "SchedulerAgendaDateHeaderComponent",
       "SchedulerBlockComponent",
+      "SchedulerCategoryComponent",
       "SchedulerCellContentComponent",
       "SchedulerComponent",
       "SchedulerDayHeaderComponent",
       "SchedulerEventComponent",
       "SchedulerEventContentComponent",
       "SchedulerHeaderComponent",
+      "SchedulerLegendComponent",
+      "SchedulerMoreContentComponent",
+      "SchedulerQuickInfoComponent",
       "SchedulerResourceAreaHeaderComponent",
       "SchedulerResourceColumnHeaderComponent",
       "SchedulerResourceComponent",
       "SchedulerResourceGroupComponent",
       "SchedulerResourceRowComponent",
       "SchedulerSelectionToolbarComponent",
+      "SchedulerSlotComponent",
       "SchedulerTimeLabelComponent",
       "SchedulerTimelineHeaderComponent",
       "SchedulerViewComponent",
@@ -6303,6 +7350,7 @@
     ],
     "@pixel-brewery/mosaik-elements-angular/components/scroll": [
       "SCROLL_DEFAULT_PROPS",
+      "SCROLL_INTL",
       "ScrollComponent"
     ],
     "@pixel-brewery/mosaik-elements-angular/components/scrub-slider": [
@@ -6313,6 +7361,14 @@
       "SEARCH_BOX_DEFAULT_PROPS",
       "SEARCH_BOX_INTL",
       "SearchBoxComponent"
+    ],
+    "@pixel-brewery/mosaik-elements-angular/components/section": [
+      "SECTION_CONTENT_DEFAULT_PROPS",
+      "SECTION_DEFAULT_PROPS",
+      "SECTION_HEADER_DEFAULT_PROPS",
+      "SectionComponent",
+      "SectionContentComponent",
+      "SectionHeaderComponent"
     ],
     "@pixel-brewery/mosaik-elements-angular/components/segment": [
       "SEGMENT_DEFAULT_PROPS",
@@ -6356,6 +7412,7 @@
       "SHEET_HEADER_DEFAULT_PROPS",
       "SHEET_HEADER_SUB_TEXT_DEFAULT_PROPS",
       "SHEET_HEADER_TEXT_DEFAULT_PROPS",
+      "SHEET_INTL",
       "SheetComponent",
       "SheetContentComponent",
       "SheetFooterComponent",
@@ -6366,6 +7423,7 @@
     "@pixel-brewery/mosaik-elements-angular/components/shell": [
       "APP_DEFAULT_PROPS",
       "APP_HEADER_DEFAULT_PROPS",
+      "APP_HEADER_INTL",
       "AppComponent",
       "AppHeaderComponent"
     ],
@@ -6377,6 +7435,11 @@
     "@pixel-brewery/mosaik-elements-angular/components/skeleton": [
       "SKELETON_DEFAULT_PROPS",
       "SkeletonComponent"
+    ],
+    "@pixel-brewery/mosaik-elements-angular/components/slide-button": [
+      "SLIDE_BUTTON_DEFAULT_PROPS",
+      "SLIDE_BUTTON_INTL",
+      "SlideButtonComponent"
     ],
     "@pixel-brewery/mosaik-elements-angular/components/slider": [
       "SLIDER_DEFAULT_PROPS",
@@ -6412,6 +7475,7 @@
     ],
     "@pixel-brewery/mosaik-elements-angular/components/stepper": [
       "STEPPER_DEFAULT_PROPS",
+      "STEPPER_INTL",
       "STEPPER_ITEM_DEFAULT_PROPS",
       "StepperComponent",
       "StepperItemComponent"
@@ -6420,6 +7484,22 @@
       "STICKY_DEFAULT_PROPS",
       "StickyComponent"
     ],
+    "@pixel-brewery/mosaik-elements-angular/components/stories": [
+      "STORIES_DEFAULT_PROPS",
+      "STORIES_GROUP_DEFAULT_PROPS",
+      "STORIES_INTL",
+      "STORIES_ITEM_DEFAULT_PROPS",
+      "STORIES_ITEM_INTL",
+      "STORIES_TRAY_DEFAULT_PROPS",
+      "STORIES_TRAY_INTL",
+      "STORIES_TRAY_ITEM_DEFAULT_PROPS",
+      "STORIES_TRAY_ITEM_INTL",
+      "StoriesComponent",
+      "StoriesGroupComponent",
+      "StoriesItemComponent",
+      "StoriesTrayComponent",
+      "StoriesTrayItemComponent"
+    ],
     "@pixel-brewery/mosaik-elements-angular/components/success": [
       "SUCCESS_STATE_DEFAULT_PROPS",
       "SuccessStateComponent"
@@ -6427,6 +7507,10 @@
     "@pixel-brewery/mosaik-elements-angular/components/summary": [
       "SUMMARY_DEFAULT_PROPS",
       "SummaryComponent"
+    ],
+    "@pixel-brewery/mosaik-elements-angular/components/swap": [
+      "SWAP_DEFAULT_PROPS",
+      "SwapComponent"
     ],
     "@pixel-brewery/mosaik-elements-angular/components/swipe": [
       "SWIPE_DEFAULT_PROPS",
@@ -6481,6 +7565,10 @@
       "TableHeaderComponent",
       "TableHeaderRowComponent"
     ],
+    "@pixel-brewery/mosaik-elements-angular/components/tag-pile": [
+      "TAG_PILE_DEFAULT_PROPS",
+      "TagPileComponent"
+    ],
     "@pixel-brewery/mosaik-elements-angular/components/text": [
       "TEXT_DEFAULT_PROPS",
       "TextComponent"
@@ -6489,6 +7577,11 @@
       "TEXT_BOX_DEFAULT_PROPS",
       "TEXT_BOX_INTL",
       "TextBoxComponent"
+    ],
+    "@pixel-brewery/mosaik-elements-angular/components/text-diff": [
+      "TEXT_DIFF_DEFAULT_PROPS",
+      "TEXT_DIFF_INTL",
+      "TextDiffComponent"
     ],
     "@pixel-brewery/mosaik-elements-angular/components/text-effect": [
       "TEXT_EFFECT_DEFAULT_PROPS",
@@ -6525,6 +7618,7 @@
     ],
     "@pixel-brewery/mosaik-elements-angular/components/tile-list": [
       "TILE_LIST_DEFAULT_PROPS",
+      "TILE_LIST_INTL",
       "TILE_LIST_ITEM_DEFAULT_PROPS",
       "TileListComponent",
       "TileListItemComponent"
@@ -6559,8 +7653,11 @@
     "@pixel-brewery/mosaik-elements-angular/components/toast": [
       "TOAST_ACTIONS_DEFAULT_PROPS",
       "TOAST_DEFAULT_PROPS",
+      "TOAST_STACK_DEFAULT_PROPS",
+      "TOAST_STACK_INTL",
       "ToastActionsComponent",
-      "ToastComponent"
+      "ToastComponent",
+      "ToastStackComponent"
     ],
     "@pixel-brewery/mosaik-elements-angular/components/toggle-button": [
       "TOGGLE_BUTTON_DEFAULT_PROPS",
@@ -6574,6 +7671,7 @@
     ],
     "@pixel-brewery/mosaik-elements-angular/components/toggletip": [
       "TOGGLE_TIP_DEFAULT_PROPS",
+      "TOGGLE_TIP_INTL",
       "ToggleTipComponent"
     ],
     "@pixel-brewery/mosaik-elements-angular/components/toolbar": [
@@ -6595,6 +7693,11 @@
       "TourNavComponent",
       "TourStepComponent"
     ],
+    "@pixel-brewery/mosaik-elements-angular/components/translation-box": [
+      "TRANSLATION_BOX_DEFAULT_PROPS",
+      "TRANSLATION_BOX_INTL",
+      "TranslationBoxComponent"
+    ],
     "@pixel-brewery/mosaik-elements-angular/components/tree": [
       "TREE_DEFAULT_PROPS",
       "TREE_INTL",
@@ -6609,6 +7712,7 @@
     ],
     "@pixel-brewery/mosaik-elements-angular/components/video": [
       "VIDEO_DEFAULT_PROPS",
+      "VIDEO_INTL",
       "VideoComponent"
     ],
     "@pixel-brewery/mosaik-elements-angular/components/virtualize": [
@@ -6625,6 +7729,7 @@
     ],
     "@pixel-brewery/mosaik-elements-angular/components/wizard": [
       "WIZARD_DEFAULT_PROPS",
+      "WIZARD_INTL",
       "WIZARD_STEP_DEFAULT_PROPS",
       "WizardComponent",
       "WizardStepComponent"
@@ -6635,8 +7740,8 @@
     ]
   },
   "framework_source": {
-    "ref": "v0.1.204",
-    "commit": "e2608c184073648f86c1d1cacb410f8ec061ca6d",
+    "ref": "v0.1.260",
+    "commit": "9f0048df902dfec5b6fb085c051c5c2c76059447",
     "paths": [
       "libs/mosaik-elements-react",
       "libs/mosaik-elements-vue",

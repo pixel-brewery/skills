@@ -97,6 +97,18 @@ class ApplicationChecks(unittest.TestCase):
         self.assertTrue(CHECKER['verified_mosaik_export']('TextBoxComponent', '@pixel-brewery/mosaik-elements-angular'))
         self.assertFalse(CHECKER['verified_mosaik_export']('TextboxComponent', '@pixel-brewery/mosaik-elements-angular'))
 
+    def test_components_resolve_through_main_and_component_subpath_entrypoints(self):
+        self.assertEqual(self.inspect('<mosaik-context-menu></mosaik-context-menu>').findings, [])
+        for package, name in [('react', 'ContextMenu'), ('vue', 'ContextMenuComponent'), ('svelte', 'MosaikContextMenu'), ('angular', 'ContextMenuComponent')]:
+            with self.subTest(package=package):
+                main = f'@pixel-brewery/mosaik-elements-{package}'
+                self.assertTrue(CHECKER['verified_mosaik_export'](name, main))
+                self.assertTrue(CHECKER['verified_mosaik_export'](name, f'{main}/components/context-menu'))
+        source = "import { ContextMenu } from '@pixel-brewery/mosaik-elements-react/components/context-menu'; const V=()=> <ContextMenu/>;"
+        result = self.inspect(source, 'View.tsx')
+        self.assertEqual(result.findings, [])
+        self.assertEqual(result.components, 1)
+
     def test_layout_and_native_semantic_text_need_no_component_minimum(self):
         result = self.inspect('<main class="flex min-h-screen flex-col gap-2"><h1>Heading</h1><p>Text</p></main>')
         self.assertEqual(result.findings, [])
